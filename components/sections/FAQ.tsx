@@ -4,10 +4,24 @@ import * as React from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Plus, Minus } from 'lucide-react';
 import { Reveal, GradientText } from '@/components/motion/Reveal';
-import { faqs } from '@/lib/content';
+import { faqs, type Faq } from '@/lib/content';
 import { cn } from '@/lib/utils';
 
-export function FAQ() {
+type FAQProps = {
+  eyebrow?: string;
+  title?: React.ReactNode;
+  items?: Faq[];
+};
+
+export function FAQ({
+  eyebrow = 'FAQ',
+  title = (
+    <>
+      Small Business Web Development & SEO Questions, <GradientText>Answered</GradientText>
+    </>
+  ),
+  items = faqs,
+}: FAQProps) {
   const [open, setOpen] = React.useState<number | null>(0);
 
   return (
@@ -15,15 +29,15 @@ export function FAQ() {
       <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
         <Reveal className="text-center">
           <span className="text-sm font-semibold uppercase tracking-widest text-orange-600 dark:text-orange-400">
-            FAQ
+            {eyebrow}
           </span>
           <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
-            Small Business Web Development & SEO Questions, <GradientText>Answered</GradientText>
+            {title}
           </h2>
         </Reveal>
 
         <div className="mt-10 space-y-3">
-          {faqs.map((faq, i) => {
+          {items.map((faq, i) => {
             const isOpen = open === i;
             return (
               <Reveal key={faq.question} delay={i * 0.04}>

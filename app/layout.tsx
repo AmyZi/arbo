@@ -1,21 +1,22 @@
 // @ts-ignore: side-effect import for global CSS (handled by Next.js)
 import './globals.css';
 import type { Metadata } from 'next';
-import { Inter, Sora } from 'next/font/google';
+//import { Inter, Sora } from 'next/font/google';
 import { Toaster } from '@/components/ui/sonner';
 import  {JsonLd}  from '@/components/JsonLd';
 import { siteConfig } from '@/lib/content';
 import { Footer } from '@/components/Footer';
 import { Navbar } from '@/components/Navbar';
 import SiteChrome from "@/components/SiteChrome";
+import { Bricolage_Grotesque } from "next/font/google";
 
-const inter = Inter({ 
-  subsets: ['latin'], 
-  variable: '--font-inter', 
-  display: 'swap' 
+const heading = Bricolage_Grotesque({
+  subsets: ["latin"],
+  display: "swap",
+  variable: "--font-heading",
 });
 
-const sora = Sora({ 
+const sora = Bricolage_Grotesque({ 
   subsets: ['latin'], 
   variable: '--font-display', 
   display: 'swap', 
@@ -172,7 +173,7 @@ const structuredData = [
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${inter.variable} ${sora.variable}`} suppressHydrationWarning>
+    <html lang="en" className={`${heading.variable} ${sora.variable}`} suppressHydrationWarning>
       <body className="font-sans bg-background text-foreground">
         <JsonLd data={structuredData} />
         <SiteChrome>

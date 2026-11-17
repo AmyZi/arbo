@@ -173,16 +173,16 @@ export const testimonials: Testimonial[] = [
   {
     quote:
       'We doubled our monthly small business leads in 30 days. For the first time, I\u2019m not chasing customers \u2014 they\u2019re finding us.',
-    name: 'Jordan Ellis',
-    role: 'Owner',
-    company: 'Ellis Home Services',
+    name: 'Jonas Ahlgrens',
+    role: 'Founder',
+    company: 'Ahlgrens Husbilar',
   },
   {
     quote:
       'I went from feast-or-famine to fully booked. This system finally gave my small business the predictable growth I\u2019d been chasing for years.',
-    name: 'Priya Nathan',
-    role: 'Founder',
-    company: 'Nathan & Co. Studio',
+    name: 'Melvis Melroy',
+    role: 'Owner',
+    company: 'Melroy Beauty Salon',
   },
 ];
 
@@ -209,6 +209,7 @@ export const footerSections: { title: string; links: NavItem[] }[] = [
     title: 'Company',
     links: [
       { label: 'About', href: '/#manifesto' },
+      { label: 'Webbyrå Borås', href: '/webbyra-boras' },
       { label: 'Contact', href: '/contact' },
       { label: 'Privacy', href: '/privacy' },
     ],

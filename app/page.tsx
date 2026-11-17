@@ -4,6 +4,7 @@ import { Manifesto } from '@/components/sections/Manifesto';
 import { Workflow } from '@/components/sections/Workflow';
 import { Features } from '@/components/sections/Features';
 import { Stats } from '@/components/sections/Stats';
+import { About } from '@/components/sections/About';
 import { Pricing } from '@/components/sections/Pricing';
 import { FAQ } from '@/components/sections/FAQ';
 import { Newsletter } from '@/components/sections/Newsletter';
@@ -32,6 +33,7 @@ export default function Home() {
         <Workflow />
         <Features />
         <Stats />
+        <About />
         <Pricing />
         <FAQ />
         <Newsletter />

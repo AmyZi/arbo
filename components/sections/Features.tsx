@@ -2,27 +2,47 @@
 
 import { motion } from 'framer-motion';
 import { Reveal, Stagger, fadeInUp, GradientText } from '@/components/motion/Reveal';
-import { features } from '@/lib/content';
+import { features, type Feature } from '@/lib/content';
+import type { ReactNode } from 'react';
 
-export function Features() {
+type FeaturesProps = {
+  id?: string;
+  eyebrow?: string;
+  title?: ReactNode;
+  intro?: string;
+  items?: Feature[];
+  columns?: 3 | 4;
+};
+
+export function Features({
+  id = 'features',
+  eyebrow = 'Why it works',
+  title = (
+    <>
+      Small Business SEO & Web Engine Built to <GradientText>dominate your market</GradientText>
+    </>
+  ),
+  intro = 'One system for customer acquisition, conversion, and automation. No more stitching together six different tools and hoping it works.',
+  items = features,
+  columns = 3,
+}: FeaturesProps) {
   return (
-    <section id="features" className="relative py-24 sm:py-32">
+    <section id={id} className="relative py-24 sm:py-32">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal className="mx-auto max-w-2xl text-center">
           <span className="text-sm font-semibold uppercase tracking-widest text-orange-600 dark:text-orange-400">
-            Why it works
+            {eyebrow}
           </span>
           <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
-            Small Business SEO & Web Engine Built to <GradientText>dominate your market</GradientText>
+            {title}
           </h2>
           <p className="mt-4 text-lg text-muted-foreground">
-            One system for customer acquisition, conversion, and automation.
-            No more stitching together six different tools and hoping it works.
+            {intro}
           </p>
         </Reveal>
 
-        <Stagger className="mt-16 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {features.map((feature) => {
+        <Stagger className={`mt-16 grid gap-5 sm:grid-cols-2 ${columns === 4 ? 'lg:grid-cols-4' : 'lg:grid-cols-3'}`}>
+          {items.map((feature) => {
             const Icon = feature.icon;
             return (
               <motion.div

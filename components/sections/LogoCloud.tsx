@@ -4,14 +4,10 @@ import { motion } from 'framer-motion';
 import { Reveal } from '@/components/motion/Reveal';
 
 const logos = [
-  'Bloom & Co',
-  'Ridgeline Fitness',
-  'The Corner Cafe',
-  'Sunset Realty',
-  'Maple Dental',
-  'Forge Auto',
-  'Petal & Stem',
-  'Bright Bookkeeping',
+  'Chick Centric',
+  'Ahlgren\'s Husbilar',
+  '4Life App',
+  'Melroy Beauty Salon',
 ];
 
 export function LogoCloud() {

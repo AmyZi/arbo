@@ -2,8 +2,6 @@ import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowRight, ArrowUpRight, Phone } from 'lucide-react';
-import { Navbar } from '@/components/Navbar';
-import { Footer } from '@/components/Footer';
 import { PageBackground } from '@/components/ui/PageBackground';
 import { JsonLd } from '@/components/JsonLd';
 import { baseNodes, webPage, breadcrumbs, graph } from '@/lib/schema';
@@ -16,8 +14,8 @@ const CONTACT = {
   role: 'Web developer & SEO specialist',
   photo: '/images/amina-abah.jpeg',
   photoAlt: 'Amina Abah, web developer and SEO specialist at ArboWeb',
-  phoneDisplay: '+46 70 123 45 67',
-  phoneHref: '+46701234567',
+  phoneDisplay: '+46 73 735 00 19',
+  phoneHref: '+46737350019',
   linkedin: 'https://www.linkedin.com/in/amina-idris-at-lkin',
 };
 
@@ -36,13 +34,13 @@ const WHAT_I_DO = [
   },
 ];
 
-const path = '/contact'; // match your trailingSlash setting
+const path = '/contact';
 
 export const metadata: Metadata = {
   title: 'Contact | ArboWeb',
   description:
     'Talk directly with the developer behind ArboWeb. Call, connect on LinkedIn, or request a free SEO audit.',
-  alternates: { canonical: path }, // requires metadataBase in your root layout
+  alternates: { canonical: path }, 
 };
 
 export default function ContactPage() {

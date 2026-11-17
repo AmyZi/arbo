@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, type FormEvent } from 'react';
+import { useEffect, useState, type FormEvent } from 'react';
 import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import { motion } from 'framer-motion';
@@ -14,7 +14,13 @@ const planLabels: Record<Exclude<PlanId, ''>, string> = {
   custom: 'Custom Website Design & Growth Build',
 };
 
-export function GetStartedForm() {
+export function GetStartedForm({
+  source,
+  defaultPlan = '',
+}: {
+  source?: string;
+  defaultPlan?: PlanId;
+} = {}) {
   const searchParams = useSearchParams();
   const planParam = (searchParams.get('plan') ?? '') as PlanId;
 
@@ -35,9 +41,14 @@ export function GetStartedForm() {
     phone: '',
     business: '',
     website: '',
-    plan: planParam in planLabels ? planParam : ('' as PlanId),
+    plan: planParam in planLabels ? planParam : defaultPlan,
     message: '',
   });
+
+  // Keep the plan in sync when a link on the same page changes ?plan=
+  useEffect(() => {
+    if (planParam in planLabels) setForm((prev) => ({ ...prev, plan: planParam }));
+  }, [planParam]);
 
   function update<K extends keyof typeof form>(key: K, value: (typeof form)[K]) {
     setForm((prev) => ({ ...prev, [key]: value }));
@@ -52,7 +63,7 @@ export function GetStartedForm() {
       const res = await fetch('/api/lead', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ ...form, confirm_human: confirmHuman, renderedAt }),
+        body: JSON.stringify({ ...form, source, confirm_human: confirmHuman, renderedAt }),
       });
 
       if (!res.ok) {

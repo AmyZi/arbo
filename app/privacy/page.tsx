@@ -1,6 +1,4 @@
 import type { Metadata } from 'next';
-import { Navbar } from '@/components/Navbar';
-import { Footer } from '@/components/Footer';
 import { PageBackground } from '@/components/ui/PageBackground';
 import { JsonLd } from '@/components/JsonLd';
 import { baseNodes, webPage, breadcrumbs, graph } from '@/lib/schema';

@@ -27,7 +27,7 @@ const tiers = [
   {
     name: 'Rank & Track',
     planId: 'rank',
-    price: '$49',
+    price: '$300',
     cadence: 'month ($39/mo billed annually)',
     description:
       'Track your keyword rankings, capture more leads, and systematically outrank local competitors.',

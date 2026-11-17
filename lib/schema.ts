@@ -75,6 +75,22 @@ export function organizationRef(): Node {
   };
 }
 
+/** The person behind the business. Include on pages that show the About section. */
+export function person(): Node {
+  return {
+    "@type": "Person",
+    "@id": `${SITE.url}/#amina-abah`,
+    name: "Amina Abah",
+    jobTitle: "Full-stack developer and founder",
+    image: `${SITE.url}/images/amina-abah.jpeg`,
+    url: SITE.url,
+    worksFor: { "@id": ORG_ID },
+    alumniOf: { "@type": "CollegeOrUniversity", name: "University of Gothenburg" },
+    homeLocation: { "@type": "City", name: "Borås" },
+    knowsLanguage: SITE.languages,
+  };
+}
+
 export function website(): Node {
   return {
     "@type": "WebSite",
