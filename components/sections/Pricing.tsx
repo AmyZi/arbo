@@ -23,6 +23,7 @@ const tiers = [
     ],
     cta: 'Request Free Audit',
     highlighted: false,
+    hidden: false,
   },
   {
     name: 'Rank & Track',
@@ -42,6 +43,7 @@ const tiers = [
     ],
     cta: 'Start Ranking Now',
     highlighted: true,
+    hidden: true,
   },
   {
     name: 'Custom Build & Scale',
@@ -60,6 +62,7 @@ const tiers = [
     ],
     cta: 'Book Growth Call',
     highlighted: false,
+    hidden: false,
   },
 ];
 
@@ -81,6 +84,8 @@ export function Pricing() {
     };
   }, []);
 
+  const visibleTiers = tiers.filter((tier) => !tier.hidden);
+
   return (
     <section id="pricing" className="relative py-24 sm:py-32">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -96,8 +101,8 @@ export function Pricing() {
           </p>
         </Reveal>
 
-        <Stagger className="mt-16 grid gap-6 lg:grid-cols-3">
-          {tiers.map((tier) => {
+        <Stagger className="mt-16 grid gap-6 lg:grid-cols-2">
+          {visibleTiers.map((tier) => {
             const isRankTier = tier.planId === 'rank';
             const isAuditTier = tier.planId === 'audit';
             const hasLocalCurrency = localPrice && !localPrice.isUS;
@@ -153,7 +158,7 @@ export function Pricing() {
                 <p className="mt-2 text-sm text-muted-foreground">{tier.description}</p>
 
                 <ul className="mt-6 flex-1 space-y-3">
-                  {tier.features.map((f) => (
+                  {(tier.features ?? []).map((f) => (
                     <li key={f} className="flex items-start gap-2.5 text-sm">
                       <Check className="mt-0.5 h-4 w-4 shrink-0 text-orange-500" />
                       <span className="text-foreground">{f}</span>
