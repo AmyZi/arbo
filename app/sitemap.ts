@@ -20,7 +20,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
-      url: `${siteConfig.url}/webbyra-boras`,
+      url: `${siteConfig.url}/seo-byra-boras`,
       lastModified: now,
       changeFrequency: 'monthly',
       priority: 0.8,
