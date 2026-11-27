@@ -20,7 +20,14 @@ const DESCRIPTION =
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
-  alternates: { canonical: path },
+  alternates: {
+    canonical:'/', 
+    languages: {
+      'sv-SE': '/',
+      'en-US': '/en',
+      'x-default': '/',
+    }
+    },
   openGraph: {
     title: TITLE,
     description: DESCRIPTION,
