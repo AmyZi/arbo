@@ -1,9 +1,9 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
 import { Suspense } from 'react';
-import { ArrowRight, Check, Sparkles } from 'lucide-react';
+import { ArrowRight, Sparkles } from 'lucide-react';
 import { Reveal, GlowBadge, GradientText } from '@/components/motion/Reveal';
 import { Button } from '@/components/ui/button';
+import { Pricing } from '@/components/sections/Pricing';
 import { FAQ } from '@/components/sections/FAQ';
 import { About } from '@/components/sections/About';
 import { JsonLd } from '@/components/JsonLd';
@@ -12,7 +12,7 @@ import { boraFaqs } from '@/lib/content-sv';
 import { GetStartedForm } from './get-started/GetStartedForm';
 import { Services, Process } from './webbyra-boras/Sections';
 
-const path = '/webbyra-boras';
+const path = '/';
 const TITLE = 'Webbyrå i Borås – hemsidor som syns på Google | ArboWeb';
 const DESCRIPTION =
   'ArboWeb är en utvecklarledd webbyrå i Borås. Vi bygger snabba hemsidor och jobbar med SEO för småföretag. Begär en kostnadsfri SEO-analys.';
@@ -21,13 +21,13 @@ export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   alternates: {
-    canonical:'/', 
+    canonical: '/',
     languages: {
       'sv-SE': '/',
       'en-US': '/en',
       'x-default': '/',
-    }
     },
+  },
   openGraph: {
     title: TITLE,
     description: DESCRIPTION,
@@ -38,31 +38,7 @@ export const metadata: Metadata = {
   },
 };
 
-// Prices: the SEK figure for Rank & Track is the existing $49/month tier
-// converted at the site's SE rate (10.4). Change if you want your own SEK price.
-const packages = [
-  {
-    name: 'Kostnadsfri SEO-analys',
-    price: '0 kr',
-    note: 'ingen bindning',
-    text: 'Vi går igenom din webbplats och ger dig tre konkreta prioriteringar.',
-    points: ['Teknisk SEO-genomgång', 'Strategisamtal på 30 minuter', 'Lokal synlighet i Borås'],
-    plan: 'audit',
-    highlighted: false,
-  },
-  
-  {
-    name: 'Skräddarsydd webbplats',
-    price: 'Offert',
-    note: 'fast pris efter genomgång',
-    text: 'En ny hemsida eller ett eget system byggt runt din nisch och din SEO.',
-    points: ['Egen Next.js-sajt', 'Innehåll och strukturerad data', 'Bokning och integrationer'],
-    plan: 'custom',
-    highlighted: false,
-  },
-];
-
-export default function WebbyraBorasPage() {
+export default function HomePage() {
   const data = graph([
     ...baseNodes(),
     webPage({
@@ -74,10 +50,7 @@ export default function WebbyraBorasPage() {
       hasBreadcrumb: true,
       mainEntity: faqEntities(boraFaqs.map((f) => ({ q: f.question, a: f.answer }))),
     }),
-    breadcrumbs(path, [
-      { name: 'Hem', path: '/' },
-      { name: 'Webbyrå i Borås', path },
-    ]),
+    breadcrumbs(path, [{ name: 'Hem', path: '/' }]),
     {
       ...service({
         path,
@@ -88,6 +61,9 @@ export default function WebbyraBorasPage() {
       }),
       areaServed: [
         { '@type': 'City', name: 'Borås' },
+        { '@type': 'City', name: 'Sandared' },
+        { '@type': 'City', name: 'Dalsjöfors' },
+        { '@type': 'City', name: 'Viskafors' },
         { '@type': 'AdministrativeArea', name: 'Västra Götaland' },
         { '@type': 'Country', name: 'Sverige' },
       ],
@@ -132,7 +108,7 @@ export default function WebbyraBorasPage() {
             <Reveal delay={0.1}>
               {/* Illustration of the page's own Google result */}
               <div className="serp-card" aria-hidden="true">
-                <p className="serp-url">arboweb.com › webbyra-boras</p>
+                <p className="serp-url">www.arboweb.com</p>
                 <p className="serp-title">{TITLE}</p>
                 <p className="serp-desc">{DESCRIPTION}</p>
               </div>
@@ -142,61 +118,8 @@ export default function WebbyraBorasPage() {
 
         <Services />
 
-        {/* Priser */}
-        <section id="priser" className="relative py-24 sm:py-32">
-          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-            <Reveal className="mx-auto max-w-2xl text-center">
-              <span className="text-sm font-semibold uppercase tracking-widest text-orange-600 dark:text-orange-400">
-                Priser
-              </span>
-              <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
-                Tydliga priser, <GradientText>inga överraskningar</GradientText>
-              </h2>
-              <p className="mt-4 text-lg text-muted-foreground">
-                Alla priser är exklusive moms. Skräddarsydda projekt får ett fast pris efter en
-                kostnadsfri genomgång.
-              </p>
-            </Reveal>
-
-            <div className="mt-16 grid gap-5 lg:grid-cols-3">
-              {packages.map((p, i) => (
-                <Reveal key={p.name} delay={i * 0.08}>
-                  <div
-                    className={`relative flex h-full flex-col rounded-2xl border bg-card p-6 shadow-sm dark:border-white/10 ${
-                      p.highlighted
-                        ? 'border-orange-500/40 shadow-xl shadow-orange-500/5'
-                        : 'border-slate-200/60'
-                    }`}
-                  >
-                    <h3 className="font-display text-lg font-semibold text-foreground">{p.name}</h3>
-                    <p className="mt-4 font-display text-4xl font-extrabold tracking-tighter text-foreground">
-                      {p.price}
-                    </p>
-                    <p className="text-sm text-muted-foreground">{p.note}</p>
-                    <p className="mt-4 text-sm text-muted-foreground">{p.text}</p>
-                    <ul className="mt-5 space-y-2 text-sm text-foreground">
-                      {p.points.map((pt) => (
-                        <li key={pt} className="flex items-start gap-2">
-                          <Check className="mt-0.5 h-4 w-4 shrink-0 text-orange-500" />
-                          {pt}
-                        </li>
-                      ))}
-                    </ul>
-                    <Button
-                      asChild
-                      variant={p.highlighted ? 'default' : 'outline'}
-                      className={`mt-8 h-11 rounded-xl ${
-                        p.highlighted ? 'bg-gradient-warm text-white hover:opacity-90' : ''
-                      }`}
-                    >
-                      <Link href={`/webbyra-boras?plan=${p.plan}#kontakt`}>Kom igång</Link>
-                    </Button>
-                  </div>
-                </Reveal>
-              ))}
-            </div>
-          </div>
-        </section>
+        {/* Tydliga priser från components/sections/Pricing.tsx */}
+        <Pricing />
 
         {/* Case */}
         <section id="case" className="relative py-24 sm:py-32">
@@ -218,10 +141,10 @@ export default function WebbyraBorasPage() {
                 Målet var detsamma som för alla våra kunder: att rätt besökare hittar sidan på
                 Google och lätt tar kontakt.
               </p>
-              {/* TODO: add measured results here once Ahlgrens has approved them */}
             </Reveal>
           </div>
         </section>
+
         <About
           id="om-mig"
           eyebrow="Om mig"
@@ -270,9 +193,8 @@ export default function WebbyraBorasPage() {
               </p>
             </Reveal>
             <Reveal className="mt-12" delay={0.1}>
-              {/* useSearchParams inside the form needs a Suspense boundary */}
               <Suspense fallback={null}>
-                <GetStartedForm source="webbyra-boras" defaultPlan="audit" />
+                <GetStartedForm source="homepage-sv" defaultPlan="audit" />
               </Suspense>
             </Reveal>
           </div>
