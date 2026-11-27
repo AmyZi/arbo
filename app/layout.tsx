@@ -58,7 +58,7 @@ export const metadata: Metadata = {
   category: 'Small Business Web Development and SEO',
   alternates: { 
     canonical: '/', 
-    languages: { 'en-US': '/' } 
+    languages: { 'sv-SE': '/' } 
   },
   openGraph: {
     type: 'website',
@@ -162,7 +162,7 @@ const structuredData = [
     name: 'ArboWeb',
     url: siteUrl,
     publisher: { '@id': `${siteUrl}/#organization` },
-    inLanguage: 'en-US',
+    inLanguage: 'sv-SE',
     potentialAction: {
       '@type': 'SearchAction',
       target: `${siteUrl}/blog?search={search_term_string}`,
@@ -173,7 +173,7 @@ const structuredData = [
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${heading.variable} ${sora.variable}`} suppressHydrationWarning>
+    <html lang="sv" className={`${heading.variable} ${sora.variable}`} suppressHydrationWarning>
       <body className="font-sans bg-background text-foreground">
         <JsonLd data={structuredData} />
         <SiteChrome>
