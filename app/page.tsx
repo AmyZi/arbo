@@ -119,7 +119,7 @@ export default function HomePage() {
         <Services />
 
         {/* Tydliga priser från components/sections/Pricing.tsx */}
-        <Pricing />
+        <Pricing locale="sv" ctaHrefBase="/" />
 
         {/* Case */}
         <section id="case" className="relative py-24 sm:py-32">
@@ -193,9 +193,13 @@ export default function HomePage() {
               </p>
             </Reveal>
             <Reveal className="mt-12" delay={0.1}>
-              <Suspense fallback={null}>
-                <GetStartedForm source="homepage-sv" defaultPlan="audit" />
-              </Suspense>
+              {/* translate="no" stops browser auto-translate from rewriting the form's DOM,
+                  which is what triggers the removeChild error on submit */}
+              <div translate="no">
+                <Suspense fallback={null}>
+                  <GetStartedForm source="homepage-sv" defaultPlan="audit" />
+                </Suspense>
+              </div>
             </Reveal>
           </div>
         </section>
