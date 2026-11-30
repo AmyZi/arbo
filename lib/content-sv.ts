@@ -76,6 +76,11 @@ export const boraFaqs: Faq[] = [
       'Nej. Vi utgår från Borås och Västra Götaland men arbetar digitalt med kunder i hela Sverige.',
   },
   {
+    question: 'Hur fungerar SEO med AI för företag i Borås?',
+    answer:
+      'SEO med AI innebär att vi använder moderna AI-verktyg för att analysera sökdata, hitta lokala kundfrågor och optimera din hemsidas struktur betydligt snabbare än en traditionell byrå. Det sänker dina kostnader och gör att ditt företag syns både högt upp på Google och i AI-svar som ChatGPT, Gemini och Perplexity.',
+  },
+  {
     question: 'Vad ingår i den kostnadsfria SEO-analysen?',
     answer:
       'Vi går igenom teknik, innehåll och din lokala synlighet och ger dig tre konkreta prioriteringar. Det är ingen bindning.',

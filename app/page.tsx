@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { Suspense } from 'react';
-import { ArrowRight, Sparkles } from 'lucide-react';
+import { ArrowRight, CheckCircle2, Sparkles } from 'lucide-react';
 import { Reveal, GlowBadge, GradientText } from '@/components/motion/Reveal';
 import { Button } from '@/components/ui/button';
 import { Pricing } from '@/components/sections/Pricing';
@@ -13,9 +13,9 @@ import { GetStartedForm } from './get-started/GetStartedForm';
 import { Services, Process } from './webbyra-boras/Sections';
 
 const path = '/';
-const TITLE = 'Webbyrå i Borås – hemsidor som syns på Google | ArboWeb';
+const TITLE = 'Webbyrå & SEO-byrå i Borås – Prisvärd SEO med AI | ArboWeb';
 const DESCRIPTION =
-  'ArboWeb är en utvecklarledd webbyrå i Borås. Vi bygger snabba hemsidor och jobbar med SEO för småföretag. Begär en kostnadsfri SEO-analys.';
+  'ArboWeb är en utvecklarledd digital byrå och webbyrå i Borås & Sandared. Vi bygger snabba hemsidor och erbjuder prisvärd sökmotoroptimering och SEO med AI för att skala ditt företag.';
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -54,8 +54,8 @@ export default function HomePage() {
     {
       ...service({
         path,
-        name: 'Webbyrå i Borås',
-        serviceType: 'Webbutveckling och SEO',
+        name: 'Webbyrå och SEO-byrå i Borås',
+        serviceType: 'Webbutveckling, lokal SEO och SEO med AI',
         description: DESCRIPTION,
         audience: 'Småföretag',
       }),
@@ -83,15 +83,15 @@ export default function HomePage() {
             <Reveal>
               <GlowBadge>
                 <Sparkles className="h-3.5 w-3.5" />
-                Utvecklarledd webbyrå i Borås
+                Webbyrå &amp; SEO-byrå i Borås
               </GlowBadge>
               <h1 className="mt-6 font-display text-4xl font-extrabold tracking-tighter text-foreground sm:text-5xl">
-                Webbyrå i Borås som bygger hemsidor{' '}
-                <GradientText>som syns på Google.</GradientText>
+                Webbyrå i Borås som skalar ditt företag med{' '}
+                <GradientText>hemsidor &amp; SEO med AI.</GradientText>
               </h1>
               <p className="mt-5 max-w-xl text-lg text-muted-foreground">
-                Du pratar direkt med den som bygger din sajt, och vi mäter
-                resultatet i riktiga sökdata. Börja med en kostnadsfri SEO-analys.
+                Det smartaste och mest prisvärda sättet att växa digitalt. Du pratar direkt
+                med utvecklaren som bygger din sajt, utan dyra byråmellanhänder.
               </p>
               <Button
                 asChild
@@ -112,6 +112,79 @@ export default function HomePage() {
                 <p className="serp-title">{TITLE}</p>
                 <p className="serp-desc">{DESCRIPTION}</p>
               </div>
+            </Reveal>
+          </div>
+        </section>
+
+        {/* AI-SEO Summary Block (GEO + Local Search Alignment) */}
+        <section
+          id="sammanfattning"
+          aria-labelledby="ai-seo-heading"
+          className="relative border-y border-border/50 bg-muted/20 py-14 sm:py-20"
+        >
+          <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+            <Reveal>
+              <article className="rounded-2xl border border-border/60 bg-card/70 p-6 shadow-sm backdrop-blur-sm sm:p-10">
+                <span className="text-xs font-semibold uppercase tracking-widest text-orange-600 dark:text-orange-400">
+                  Sammanfattning · Digital byrå i Borås &amp; Sandared
+                </span>
+                <h2
+                  id="ai-seo-heading"
+                  className="mt-2 font-display text-2xl font-bold tracking-tight text-foreground sm:text-3xl"
+                >
+                  Det mest prisvärda sättet att skala ditt företag med{' '}
+                  <GradientText>sökmotoroptimering och AI</GradientText>
+                </h2>
+                <p className="mt-4 text-base leading-relaxed text-muted-foreground sm:text-lg">
+                  ArboWeb är en utvecklarledd <strong>digital byrå och SEO-byrå i Borås</strong>{' '}
+                  som hjälper småföretag i hela Sjuhärad – från centrala Borås till{' '}
+                  <strong>Sandared</strong> – att få fler kunder online utan tunga byråarvoden.
+                  Genom att kombinera modern webbutveckling med{' '}
+                  <strong>SEO med AI</strong> bygger vi snabba hemsidor som rankar både på
+                  Google och i AI-sök (ChatGPT, Gemini och Perplexity).
+                </p>
+
+                <ul className="mt-6 grid gap-4 sm:grid-cols-3">
+                  <li className="flex items-start gap-3 rounded-xl border border-border/50 bg-background/60 p-4">
+                    <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-orange-600 dark:text-orange-400" />
+                    <div className="text-sm">
+                      <strong className="block font-semibold text-foreground">
+                        Prisvärd SEO utan mellanhänder
+                      </strong>
+                      <span className="text-muted-foreground">
+                        AI-effektiva arbetsflöden sänker timkostnaden och ger tydlig avkastning
+                        från dag ett.
+                      </span>
+                    </div>
+                  </li>
+
+                  <li className="flex items-start gap-3 rounded-xl border border-border/50 bg-background/60 p-4">
+                    <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-orange-600 dark:text-orange-400" />
+                    <div className="text-sm">
+                      <strong className="block font-semibold text-foreground">
+                        Lokal SEO i Borås &amp; Sandared
+                      </strong>
+                      <span className="text-muted-foreground">
+                        Riktad sökmotoroptimering som fångar köpklara kunder i ditt
+                        närområde.
+                      </span>
+                    </div>
+                  </li>
+
+                  <li className="flex items-start gap-3 rounded-xl border border-border/50 bg-background/60 p-4">
+                    <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-orange-600 dark:text-orange-400" />
+                    <div className="text-sm">
+                      <strong className="block font-semibold text-foreground">
+                        Snabb hemsida byggd för konvertering
+                      </strong>
+                      <span className="text-muted-foreground">
+                        Tekniskt optimerad kod med strukturerad data som både Google och
+                        AI-modeller förstår.
+                      </span>
+                    </div>
+                  </li>
+                </ul>
+              </article>
             </Reveal>
           </div>
         </section>
