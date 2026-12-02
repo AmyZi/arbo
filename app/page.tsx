@@ -55,7 +55,7 @@ export default function HomePage() {
       ...service({
         path,
         name: 'Webbyrå och SEO-byrå i Borås',
-        serviceType: 'Webbutveckling, lokal SEO och SEO med AI',
+        serviceType: 'Webbutveckling, lokal SEO, SEO med AI, Google Ads och innehållsstrategi',
         description: DESCRIPTION,
         audience: 'Småföretag',
       }),
@@ -63,6 +63,8 @@ export default function HomePage() {
         { '@type': 'City', name: 'Borås' },
         { '@type': 'City', name: 'Sandared' },
         { '@type': 'City', name: 'Dalsjöfors' },
+        { '@type': 'City', name: 'Lidköping' },
+        { '@type': 'City', name: 'Göteborg' },
         { '@type': 'City', name: 'Viskafors' },
         { '@type': 'AdministrativeArea', name: 'Västra Götaland' },
         { '@type': 'Country', name: 'Sverige' },

@@ -11,7 +11,7 @@ export function Services() {
   return (
     <Features
       id="tjanster"
-      columns={4}
+      columns={3}
       eyebrow="Tjänster"
       title={
         <>

@@ -83,11 +83,13 @@ export const metadata: Metadata = {
 };
 
 const serviceCatalog = [
-  'Webbutveckling & Hemsidor',
-  'Sökmotoroptimering (SEO)',
-  'Lokal SEO i Borås',
-  'Konverteringsoptimerade landningssidor',
-  'WordPress & skräddarsydda webbsystem',
+   'Webbutveckling & Hemsidor',
+    'Sökmotoroptimering (SEO)',
+    'Lokal SEO i Borås',
+    'Konverteringsoptimerade landningssidor',
+    'Google Ads (annonsering på Google)',
+    'Innehållsstrategi',
+    'WordPress & skräddarsydda webbsystem',
 ];
 
 const structuredData = [

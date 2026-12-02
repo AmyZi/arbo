@@ -1,4 +1,4 @@
-import { Globe, Search, CalendarCheck, TrendingUp, FileText, Rocket } from 'lucide-react';
+import { Globe, Search, CalendarCheck, TrendingUp, FileText, Rocket, Megaphone, PenLine } from 'lucide-react';
 import type { Feature, Step, Faq } from '@/lib/content';
 
 /* Swedish content for /webbyra-boras. Same shapes as lib/content.ts so the
@@ -32,6 +32,20 @@ export const boraServices: Feature[] = [
     description:
       'Vi följer upp hastighet, Search Console och förfrågningar, och förbättrar det som faktiskt påverkar din synlighet.',
     accent: 'from-orange-500/20 to-red-500/10',
+  },
+   {
+    icon: Megaphone,
+    title: 'Google Ads',
+    description:
+      'Annonser som ger förfrågningar, inte bara klick. Vi sätter upp kampanjer, spårning och landningssidor och visar vad varje krona ger tillbaka.',
+    accent: 'from-red-500/20 to-pink-500/10',
+  },
+  {
+    icon: PenLine,
+    title: 'Innehållsstrategi',
+    description:
+      'En tydlig plan för vad du ska publicera, utifrån vad dina kunder söker efter, så att innehållet både rankar och leder till kontakt.',
+    accent: 'from-pink-500/20 to-rose-500/10',
   },
 ];
 
