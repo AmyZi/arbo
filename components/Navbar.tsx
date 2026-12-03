@@ -42,9 +42,6 @@ export function Navbar() {
       >
         <nav className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
           <Link href="/" className="flex items-center gap-2 group" aria-label="Growth101 home">
-            <span className="relative flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-warm text-white shadow-lg shadow-orange-500/30 transition-transform group-hover:scale-105">
-              <Sparkles className="h-5 w-5" />
-            </span>
             <span className="font-display text-lg font-bold tracking-tight">
               AR<span className="text-gradient-warm">BO</span>
             </span>
