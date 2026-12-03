@@ -4,9 +4,7 @@ export const dynamic = 'force-static';
 
 const base = siteConfig.url;
 
-/* Pricing.tsx is a client component and its `content` object isn't exported,
-   so it can't be imported here. Keep this in sync with the `sv` tiers in
-   components/sections/Pricing.tsx (or move them to lib/ and import from both). */
+
 const PRICING = [
   {
     name: 'Kostnadsfri SEO-analys',
