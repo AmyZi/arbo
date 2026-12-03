@@ -67,7 +67,7 @@ export function Navbar() {
               href="/contact"
               className="text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
             >
-              Contact Us
+              Contact
             </Link>
             <Button
               asChild
