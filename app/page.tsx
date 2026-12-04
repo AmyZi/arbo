@@ -6,6 +6,7 @@ import { Button } from '@/components/ui/button';
 import { Pricing } from '@/components/sections/Pricing';
 import { FAQ } from '@/components/sections/FAQ';
 import { About } from '@/components/sections/About';
+import Hero from '@/components/sections/Hero';
 import { JsonLd } from '@/components/JsonLd';
 import { baseNodes, webPage, breadcrumbs, service, faqEntities, graph } from '@/lib/schema';
 import { boraFaqs } from '@/lib/content-sv';
@@ -77,46 +78,7 @@ export default function HomePage() {
       <JsonLd data={data} />
       <main lang="sv" className="pt-16">
         {/* Hero */}
-        <section className="relative overflow-hidden py-20 sm:py-28">
-          <div className="absolute inset-0 bg-mesh-warm" />
-          <div className="absolute inset-0 bg-grid mask-fade-b opacity-40" />
-
-          <div className="relative mx-auto grid max-w-7xl items-center gap-14 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
-            <Reveal>
-              <GlowBadge>
-                <Sparkles className="h-3.5 w-3.5" />
-                Webbyrå &amp; SEO-byrå i Borås
-              </GlowBadge>
-              <h1 className="mt-6 font-display text-4xl font-extrabold tracking-tighter text-foreground sm:text-5xl">
-                Webbyrå i Borås som skalar ditt företag med{' '}
-                <GradientText>hemsidor &amp; SEO med AI.</GradientText>
-              </h1>
-              <p className="mt-5 max-w-xl text-lg text-muted-foreground">
-                Det smartaste och mest prisvärda sättet att växa digitalt. Du pratar direkt
-                med utvecklaren som bygger din sajt, utan dyra byråmellanhänder.
-              </p>
-              <Button
-                asChild
-                size="lg"
-                className="mt-8 h-12 rounded-xl bg-gradient-warm px-8 text-white hover:opacity-90"
-              >
-                <a href="#kontakt">
-                  Begär kostnadsfri SEO-analys
-                  <ArrowRight className="ml-2 h-4 w-4" />
-                </a>
-              </Button>
-            </Reveal>
-
-            <Reveal delay={0.1}>
-              {/* Illustration of the page's own Google result */}
-              <div className="serp-card" aria-hidden="true">
-                <p className="serp-url">www.arboweb.com</p>
-                <p className="serp-title">{TITLE}</p>
-                <p className="serp-desc">{DESCRIPTION}</p>
-              </div>
-            </Reveal>
-          </div>
-        </section>
+        <Hero />
 
         {/* AI-SEO Summary Block (GEO + Local Search Alignment) */}
         <section
