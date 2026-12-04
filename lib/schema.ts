@@ -210,7 +210,7 @@ export function faqEntities(items: { q: string; a: string }[]): Node[] {
 }
 
 /* ------------------------------------------------------------------ */
-/* 6. Offer nodes (services and product)                               */
+/* 6. Audit & Strategy', nodes (services and product)                               */
 /* ------------------------------------------------------------------ */
 export function service(o: {
   path: string;

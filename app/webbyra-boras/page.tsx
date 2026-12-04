@@ -31,8 +31,6 @@ export const metadata: Metadata = {
   },
 };
 
-// Prices: the SEK figure for Rank & Track is the existing $49/month tier
-// converted at the site's SE rate (10.4). Change if you want your own SEK price.
 const packages = [
   {
     name: 'Kostnadsfri SEO-analys',

@@ -12,9 +12,10 @@ import { baseNodes, webPage, breadcrumbs, service, faqEntities, graph } from '@/
 import { boraFaqs } from '@/lib/content-sv';
 import { GetStartedForm } from './get-started/GetStartedForm';
 import { Services, Process } from './webbyra-boras/Sections';
+import { SummarySection } from "@/components/sections/SummarySection";
 
 const path = '/';
-const TITLE = 'Webbyrå & SEO-byrå i Borås – Prisvärd SEO med AI | ArboWeb';
+const TITLE = 'Webbyrå & SEO/GEO-byrå i Göteborg – Prisvärd AI-SEO | ArboWeb';
 const DESCRIPTION =
   'ArboWeb är en utvecklarledd digital byrå och webbyrå i Borås & Sandared. Vi bygger snabba hemsidor och erbjuder prisvärd sökmotoroptimering och SEO med AI för att skala ditt företag.';
 
@@ -78,84 +79,47 @@ export default function HomePage() {
       <JsonLd data={data} />
       <main lang="sv" className="pt-16">
         {/* Hero */}
-        <Hero />
+        <Hero 
+        title="Behöver ditt företag en ny webbplats?"
+        description="Känns din nuvarande sajt föråldrad, långsam eller svår att konvertera besökare på? Som
+designfokuserad webbyrå skapar vi snabba, mobilanpassade webbplatser, e-handelslösningar och
+skräddarsydda system som når rätt kunder och ger mätbara resultat."
+        ctaLabel="Kontakta oss"
+        ctaHref="/get-started"
+        />
 
         {/* AI-SEO Summary Block (GEO + Local Search Alignment) */}
-        <section
+        <SummarySection
           id="sammanfattning"
-          aria-labelledby="ai-seo-heading"
-          className="relative border-y border-border/50 bg-muted/20 py-14 sm:py-20"
-        >
-          <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
-            <Reveal>
-              <article className="rounded-2xl border border-border/60 bg-card/70 p-6 shadow-sm backdrop-blur-sm sm:p-10">
-                <span className="text-xs font-semibold uppercase tracking-widest text-orange-600 dark:text-orange-400">
-                  Sammanfattning · Digital byrå i Borås &amp; Sandared
-                </span>
-                <h2
-                  id="ai-seo-heading"
-                  className="mt-2 font-display text-2xl font-bold tracking-tight text-foreground sm:text-3xl"
-                >
-                  Det mest prisvärda sättet att skala ditt företag med{' '}
-                  <GradientText>sökmotoroptimering och AI</GradientText>
-                </h2>
-                <p className="mt-4 text-base leading-relaxed text-muted-foreground sm:text-lg">
-                  ArboWeb är en utvecklarledd <strong>digital byrå och SEO-byrå i Borås</strong>{' '}
-                  som hjälper småföretag i hela Sjuhärad – från centrala Borås till{' '}
-                  <strong>Sandared</strong> – att få fler kunder online utan tunga byråarvoden.
-                  Genom att kombinera modern webbutveckling med{' '}
-                  <strong>SEO med AI</strong> bygger vi snabba hemsidor som rankar både på
-                  Google och i AI-sök (ChatGPT, Gemini och Perplexity).
-                </p>
-
-                <ul className="mt-6 grid gap-4 sm:grid-cols-3">
-                  <li className="flex items-start gap-3 rounded-xl border border-border/50 bg-background/60 p-4">
-                    <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-orange-600 dark:text-orange-400" />
-                    <div className="text-sm">
-                      <strong className="block font-semibold text-foreground">
-                        Prisvärd SEO utan mellanhänder
-                      </strong>
-                      <span className="text-muted-foreground">
-                        AI-effektiva arbetsflöden sänker timkostnaden och ger tydlig avkastning
-                        från dag ett.
-                      </span>
-                    </div>
-                  </li>
-
-                  <li className="flex items-start gap-3 rounded-xl border border-border/50 bg-background/60 p-4">
-                    <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-orange-600 dark:text-orange-400" />
-                    <div className="text-sm">
-                      <strong className="block font-semibold text-foreground">
-                        Lokal SEO i Borås &amp; Sandared
-                      </strong>
-                      <span className="text-muted-foreground">
-                        Riktad sökmotoroptimering som fångar köpklara kunder i ditt
-                        närområde.
-                      </span>
-                    </div>
-                  </li>
-
-                  <li className="flex items-start gap-3 rounded-xl border border-border/50 bg-background/60 p-4">
-                    <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-orange-600 dark:text-orange-400" />
-                    <div className="text-sm">
-                      <strong className="block font-semibold text-foreground">
-                        Snabb hemsida byggd för konvertering
-                      </strong>
-                      <span className="text-muted-foreground">
-                        Tekniskt optimerad kod med strukturerad data som både Google och
-                        AI-modeller förstår.
-                      </span>
-                    </div>
-                  </li>
-                </ul>
-              </article>
-            </Reveal>
-          </div>
-        </section>
+          eyebrow="Sammanfattning · Digital byrå i Borås & Sandared"
+          title="Det mest prisvärda sättet att skala ditt företag med"
+          highlight="sökmotoroptimering och AI"
+          body={
+            <>
+              ArboWeb är en utvecklarledd <strong>digital byrå och SEO-byrå i Borås</strong> som hjälper
+              småföretag i hela Sjuhärad – från centrala Borås till <strong>Sandared</strong> – att få fler
+              kunder online utan tunga byråarvoden. Genom att kombinera modern webbutveckling med{" "}
+              <strong>SEO med AI</strong> bygger vi snabba hemsidor som rankar både på Google och i AI-sök
+              (ChatGPT, Gemini och Perplexity).
+            </>
+          }
+          items={[
+            {
+              title: "Prisvärd SEO utan mellanhänder",
+              text: "AI-effektiva arbetsflöden sänker timkostnaden och ger tydlig avkastning från dag ett.",
+            },
+            {
+              title: "Lokal SEO i Borås & Sandared",
+              text: "Riktad sökmotoroptimering som fångar köpklara kunder i ditt närområde.",
+            },
+            {
+              title: "Snabb hemsida byggd för konvertering",
+              text: "Tekniskt optimerad kod med strukturerad data som både Google och AI-modeller förstår.",
+            },
+          ]}
+        />
 
         <Services />
-
-        {/* Tydliga priser från components/sections/Pricing.tsx */}
         <Pricing locale="sv" ctaHrefBase="/" />
 
         {/* Case */}
