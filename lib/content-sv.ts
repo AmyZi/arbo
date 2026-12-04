@@ -16,7 +16,7 @@ export const boraServices: Feature[] = [
     icon: Search,
     title: 'SEO och synlighet på Google',
     description:
-      'Teknisk SEO, sökordsanalys och lokalt innehåll så att kunder i Borås hittar dig när de söker efter det du erbjuder.',
+      'Teknisk SEO, sökordsanalys och lokalt innehåll så att kunder i Göteborg hittar dig när de söker efter det du erbjuder.',
     accent: 'from-pink-500/20 to-rose-500/10',
   },
   {
@@ -54,7 +54,7 @@ export const boraSteps: Step[] = [
     step: '01',
     title: 'Kostnadsfri analys',
     description:
-      'Vi går igenom din webbplats, dina konkurrenter och hur du syns i Borås idag.',
+      'Vi går igenom din webbplats, dina konkurrenter och hur du syns i Göteborg idag.',
     icon: Search,
   },
   {
@@ -75,7 +75,7 @@ export const boraSteps: Step[] = [
 
 export const boraFaqs: Faq[] = [
   {
-    question: 'Vad kostar en hemsida i Borås?',
+    question: 'Vad kostar en hemsida i Göteborg?',
     answer:
       'Det beror på omfattningen. En enkel företagssajt kostar mindre än en sajt med bokning eller webbshop. Efter en kostnadsfri genomgång får du alltid ett fast pris.',
   },
@@ -85,12 +85,12 @@ export const boraFaqs: Faq[] = [
       'Tekniska förbättringar kan ge effekt inom några veckor, men nya sidor behöver oftast två till tre månader för att få stabila placeringar. Vi lovar inga placeringar, men visar hur utvecklingen mäts.',
   },
   {
-    question: 'Jobbar ni bara med företag i Borås?',
+    question: 'Jobbar ni bara med företag i Göteborg?',
     answer:
-      'Nej. Vi utgår från Borås och Västra Götaland men arbetar digitalt med kunder i hela Sverige.',
+      'Nej. Vi utgår från Göteborg och Västra Götaland men arbetar digitalt med kunder i hela Sverige.',
   },
   {
-    question: 'Hur fungerar SEO med AI för företag i Borås?',
+    question: 'Hur fungerar SEO med AI för företag i Göteborg?',
     answer:
       'SEO med AI innebär att vi använder moderna AI-verktyg för att analysera sökdata, hitta lokala kundfrågor och optimera din hemsidas struktur betydligt snabbare än en traditionell byrå. Det sänker dina kostnader och gör att ditt företag syns både högt upp på Google och i AI-svar som ChatGPT, Gemini och Perplexity.',
   },

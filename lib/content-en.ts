@@ -16,7 +16,7 @@ export const boraServices: Feature[] = [
     icon: Search,
     title: 'SEO & Google Visibility',
     description:
-      'Technical SEO, keyword research, and local content so customers in Borås find you when searching for what you offer.',
+      'Technical SEO, keyword research, and local content so customers in Göteborg find you when searching for what you offer.',
     accent: 'from-pink-500/20 to-rose-500/10',
   },
   {
@@ -54,7 +54,7 @@ export const boraSteps: Step[] = [
     step: '01',
     title: 'Free Audit',
     description:
-      'We review your website, your competitors, and your current visibility in Borås.',
+      'We review your website, your competitors, and your current visibility in Göteborg.',
     icon: Search,
   },
   {
@@ -75,7 +75,7 @@ export const boraSteps: Step[] = [
 
 export const boraFaqs: Faq[] = [
   {
-    question: 'How much does a website cost in Borås?',
+    question: 'How much does a website cost in Göteborg?',
     answer:
       'It depends on the scope. A simple business website costs less than a site with booking features or e-commerce. After a free consultation, you always receive a fixed price.',
   },
@@ -85,12 +85,12 @@ export const boraFaqs: Faq[] = [
       'Technical improvements can show results within a few weeks, while new pages typically take two to three months to achieve stable rankings. We never promise specific positions, but we transparently show how progress is measured.',
   },
   {
-    question: 'Do you only work with businesses in Borås?',
+    question: 'Do you only work with businesses in Göteborg?',
     answer:
-      'No. We are based in Borås and Västra Götaland, but we work digitally with clients across all of Sweden.',
+      'No. We are based in Göteborg and Västra Götaland, but we work digitally with clients across all of Sweden.',
   },
   {
-    question: 'How does SEO with AI work for businesses in Borås?',
+    question: 'How does SEO with AI work for businesses in Göteborg?',
     answer:
       'SEO with AI means we use modern AI tools to analyze search data, uncover local customer questions, and optimize your site structure significantly faster than a traditional agency. This lowers your costs and helps your business appear both high on Google and in AI answers like ChatGPT, Gemini, and Perplexity.',
   },

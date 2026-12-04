@@ -17,7 +17,7 @@ import { SummarySection } from "@/components/sections/SummarySection";
 const path = '/';
 const TITLE = 'Webbyrå & SEO/GEO-byrå i Göteborg – Prisvärd AI-SEO | ArboWeb';
 const DESCRIPTION =
-  'ArboWeb är en utvecklarledd digital byrå och webbyrå i Borås & Sandared. Vi bygger snabba hemsidor och erbjuder prisvärd sökmotoroptimering och SEO med AI för att skala ditt företag.';
+  'ArboWeb är en utvecklarledd digital byrå och webbyrå i Göteborg & Sandared. Vi bygger snabba hemsidor och erbjuder prisvärd sökmotoroptimering och SEO med AI för att skala ditt företag.';
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -56,7 +56,7 @@ export default function HomePage() {
     {
       ...service({
         path,
-        name: 'Webbyrå och SEO-byrå i Borås',
+        name: 'Webbyrå och SEO-byrå i Göteborg',
         serviceType: 'Webbutveckling, lokal SEO, SEO med AI, Google Ads och innehållsstrategi',
         description: DESCRIPTION,
         audience: 'Småföretag',
@@ -91,13 +91,13 @@ skräddarsydda system som når rätt kunder och ger mätbara resultat."
         {/* AI-SEO Summary Block (GEO + Local Search Alignment) */}
         <SummarySection
           id="sammanfattning"
-          eyebrow="Sammanfattning · Digital byrå i Borås & Sandared"
+          eyebrow="Sammanfattning · Digital byrå i Göteborg & Sandared"
           title="Det mest prisvärda sättet att skala ditt företag med"
           highlight="sökmotoroptimering och AI"
           body={
             <>
-              ArboWeb är en utvecklarledd <strong>digital byrå och SEO-byrå i Borås</strong> som hjälper
-              småföretag i hela Sjuhärad – från centrala Borås till <strong>Sandared</strong> – att få fler
+              ArboWeb är en utvecklarledd <strong>digital byrå och SEO-byrå i Göteborg</strong> som hjälper
+              småföretag i hela Sjuhärad – från centrala Göteborg till <strong>Sandared</strong> – att få fler
               kunder online utan tunga byråarvoden. Genom att kombinera modern webbutveckling med{" "}
               <strong>SEO med AI</strong> bygger vi snabba hemsidor som rankar både på Google och i AI-sök
               (ChatGPT, Gemini och Perplexity).
@@ -109,7 +109,7 @@ skräddarsydda system som når rätt kunder och ger mätbara resultat."
               text: "AI-effektiva arbetsflöden sänker timkostnaden och ger tydlig avkastning från dag ett.",
             },
             {
-              title: "Lokal SEO i Borås & Sandared",
+              title: "Lokal SEO i Göteborg & Sandared",
               text: "Riktad sökmotoroptimering som fångar köpklara kunder i ditt närområde.",
             },
             {
@@ -155,13 +155,13 @@ skräddarsydda system som når rätt kunder och ger mätbara resultat."
             </>
           }
           paragraphs={[
-            'Jag heter Amina Abah och är fullstack-utvecklare i Borås. Jag har arbetat med webbplatser och webbappar i ungefär fem år och driver ArboWeb som en del av ARBO AB.',
+            'Jag heter Amina Abah och är fullstack-utvecklare i Göteborg. Jag har arbetat med webbplatser och webbappar i ungefär fem år och driver ArboWeb som en del av ARBO AB.',
             'Innan jag gick över till mjukvara var jag utbildad lärare i engelska, och därför förklarar jag tekniska saker på ett enkelt sätt. Jag har sedan läst en master i Information Technology and Learning vid Göteborgs universitet, med fokus på AI-säkerhet, människocentrerad design och dataskydd.',
             'När du anlitar ArboWeb pratar du direkt med den som bygger din sajt.',
           ]}
           facts={[
             'Fullstack-utvecklare, ca 5 år',
-            'Baserad i Borås',
+            'Baserad i Göteborg',
             'Master i Information Technology and Learning, Göteborgs universitet',
             'Kundarbete för Ahlgrens Husbilar',
           ]}

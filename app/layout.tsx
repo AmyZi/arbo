@@ -37,11 +37,11 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   applicationName: 'ArboWeb',
   title: {
-    default: 'Webbyrå i Borås – Hemsidor & SEO som syns på Google | ArboWeb',
+    default: 'Webbyrå i  – Hemsidor & SEO som syns på Google | ArboWeb',
     template: '%s | ArboWeb',
   },
   description:
-    'ArboWeb är en webbyrå i Borås som bygger snabba hemsidor, lokal SEO och konverterande webbplatser som hjälper företag att synas på Google och få fler kunder.',
+    'ArboWeb är en webbyrå i Göteborg som bygger snabba hemsidor, lokal SEO och konverterande webbplatser som hjälper företag att synas på Google och få fler kunder.',
   authors: [{ name: 'ArboWeb', url: siteUrl }],
   creator: 'ArboWeb',
   publisher: 'ArboWeb',
@@ -49,21 +49,21 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'sv_SE',
     siteName: 'ArboWeb',
-    title: 'Webbyrå i Borås – Hemsidor & SEO som syns på Google | ArboWeb',
+    title: 'Webbyrå i Göteborg – Hemsidor & SEO som syns på Google | ArboWeb',
     description:
-      'Skräddarsydda hemsidor och lokal SEO för företag i Borås och hela Sverige.',
+      'Skräddarsydda hemsidor och lokal SEO för företag i Göteborg och hela Sverige.',
     images: [
       {
         url: ogImage,
         width: 1200,
         height: 630,
-        alt: 'ArboWeb – Webbyrå och SEO i Borås',
+        alt: 'ArboWeb – Webbyrå och SEO i Göteborg',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Webbyrå i Borås – Hemsidor & SEO | ArboWeb',
+    title: 'Webbyrå i Göteborg – Hemsidor & SEO | ArboWeb',
     description:
       'Syns lokalt på Google och få fler kunder med hemsidor och SEO från ArboWeb.',
     images: [ogImage],
@@ -85,7 +85,7 @@ export const metadata: Metadata = {
 const serviceCatalog = [
    'Webbutveckling & Hemsidor',
     'Sökmotoroptimering (SEO)',
-    'Lokal SEO i Borås',
+    'Lokal SEO i Göteborg',
     'Konverteringsoptimerade landningssidor',
     'Google Ads (annonsering på Google)',
     'Innehållsstrategi',
@@ -108,7 +108,7 @@ const structuredData = [
     address: {
       '@type': 'PostalAddress',
       streetAddress: 'Gånghestersvägen 129',
-      addressLocality: 'Borås',
+      addressLocality: 'Göteborg',
       postalCode: '507 62',
       addressCountry: 'SE',
     },
@@ -118,10 +118,10 @@ const structuredData = [
       longitude: 12.9765,
     },
     areaServed: [
-      { '@type': 'City', name: 'Borås' },
+      { '@type': 'City', name: 'Göteborg' },
       { '@type': 'Country', name: 'Sweden' },
     ],
-    slogan: 'Webbyrå i Borås – Hemsidor & SEO som ger fler kunder',
+    slogan: 'Webbyrå i Göteborg – Hemsidor & SEO som ger fler kunder',
     sameAs: [
       'https://www.linkedin.com/company/arboweb',
       'https://www.instagram.com/ArboWeb',

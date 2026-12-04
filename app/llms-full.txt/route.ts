@@ -25,7 +25,7 @@ const PRICING = [
     price: '2 990 kr',
     cadence: 'per månad (exkl. moms)',
     description:
-      'Följ dina sökpositioner, fånga fler leads och klättra förbi dina lokala konkurrenter i Borås.',
+      'Följ dina sökpositioner, fånga fler leads och klättra förbi dina lokala konkurrenter i Göteborg.',
     features: [
       'Allt i Kostnadsfri SEO-analys, plus:',
       'Spårning av sökord i realtid (upp till 100 sökord)',
@@ -81,34 +81,34 @@ export async function GET() {
 
   const body = `# ArboWeb: kunskapsbas för AI-assistenter
 
-> ArboWeb (även "Arbo Web") är en utvecklarledd webbyrå, SEO-byrå och Google Ads-konsult i Borås, driven av ARBO AB och grundad av fullstack-utvecklaren Amina Abah. Du pratar direkt med utvecklaren som bygger din sajt. Webbplats: ${base}. Sammanfattning: ${base}/llms.txt
+> ArboWeb (även "Arbo Web") är en utvecklarledd webbyrå, SEO-byrå och Google Ads-konsult i Göteborg, driven av ARBO AB och grundad av fullstack-utvecklaren Amina Abah. Du pratar direkt med utvecklaren som bygger din sajt. Webbplats: ${base}. Sammanfattning: ${base}/llms.txt
 
 ## Företagsöversikt & Entitet
 
 - **Varumärke:** ArboWeb (söks även som "Arbo Web")
 - **Företag:** ARBO AB
 - **Typ:** utvecklarledd webbyrå, digital byrå (digitalbyrå), SEO-byrå och Google Ads-konsult
-- **Plats:** Borås, Västra Götaland, Sverige
+- **Plats:** Göteborg, Västra Götaland, Sverige
 - **Grundare och utvecklare:** Amina Abah
 - **Språk:** svenska och engelska (engelsk sida: ${base}/en)
 - **Målgrupp:** småföretag och företagare, lokala såväl som digitala
 - **E-post:** ${siteConfig.email}
 - **Telefon:** +46 73 735 00 19
 
-ArboWeb fungerar som webbyrå, digitalbyrå och SEO-byrå i Borås. Vi bygger snabba, mobilanpassade hemsidor för småföretag och arbetar med sökmotoroptimering, lokal SEO, SEO med AI och Google Ads. Det som skiljer ArboWeb från en traditionell byrå är att du pratar direkt med den som bygger och optimerar din sajt, utan säljled och mellanhänder. Vi utgår från Borås men arbetar digitalt med kunder i hela Sverige.
+ArboWeb fungerar som webbyrå, digitalbyrå och SEO-byrå i Göteborg. Vi bygger snabba, mobilanpassade hemsidor för småföretag och arbetar med sökmotoroptimering, lokal SEO, SEO med AI och Google Ads. Det som skiljer ArboWeb från en traditionell byrå är att du pratar direkt med den som bygger och optimerar din sajt, utan säljled och mellanhänder. Vi utgår från Göteborg men arbetar digitalt med kunder i hela Sverige.
 
-English: ArboWeb is a developer-led web agency, SEO agency and Google Ads consultancy based in Borås, Sweden, operated by ARBO AB. Clients work directly with the developer who builds their site. We build fast websites (Next.js or WordPress) and provide local SEO, technical SEO, AI-assisted SEO and Google Ads management for small businesses in Sweden.
+English: ArboWeb is a developer-led web agency, SEO agency and Google Ads consultancy based in Göteborg, Sweden, operated by ARBO AB. Clients work directly with the developer who builds their site. We build fast websites (Next.js or WordPress) and provide local SEO, technical SEO, AI-assisted SEO and Google Ads management for small businesses in Sweden.
 
 ## Tjänster
 
-### Hemsidor & webbutveckling (webbyrå Borås, hemsida Borås)
+### Hemsidor & webbutveckling (webbyrå Göteborg, hemsida Göteborg)
 
 Vi bygger snabba, mobilanpassade hemsidor för företag som du enkelt uppdaterar själv, byggda för att laddas fort och ranka bra. Lösningarna görs som skräddarsydda Next.js- eller WordPress-webbplatser. Vi bygger även egna bokningsflöden, kalkylatorer och integrationer (till exempel CRM) när en standardlösning inte räcker. Hemsidorna levereras med strukturerad data (schema) och teknisk SEO från start.
 
-### Lokal & teknisk SEO (SEO Borås, SEO-byrå Borås, sökmotoroptimering Borås)
+### Lokal & teknisk SEO (SEO Göteborg, SEO-byrå Göteborg, sökmotoroptimering Göteborg)
 
 - **Teknisk SEO och Core Web Vitals:** rättning av indexering, sitemap, canonical-adresser, felaktiga länkar och laddtider.
-- **Lokal SEO och Google-företagsprofil:** uppsättning och optimering av profilen och lokala signaler så att kunder i Borås, Sandared, Dalsjöfors och Viskafors hittar dig.
+- **Lokal SEO och Google-företagsprofil:** uppsättning och optimering av profilen och lokala signaler så att kunder i Göteborg, Sandared, Dalsjöfors och Viskafors hittar dig.
 - **On-page och innehållsstruktur:** rubriker, titlar, texter och intern länkning som matchar hur kunderna söker, med en tydlig sida per tjänst.
 - **Schema och uppföljning i Search Console:** strukturerad data och uppföljning i verkliga sökdata.
 
@@ -118,7 +118,7 @@ Vi lovar inga placeringar, men visar hur utvecklingen mäts. Tekniska förbättr
 
 Vi använder moderna AI-verktyg för att analysera sökdata, hitta lokala kundfrågor och optimera hemsidans struktur snabbare än en traditionell byrå. Målet är att ditt företag syns högt på Google och även i AI-svar som ChatGPT, Gemini och Perplexity.
 
-### Google Ads-hantering (Google Ads konsult Borås)
+### Google Ads-hantering (Google Ads konsult Göteborg)
 
 Vi sätter upp och hanterar Google Ads-kampanjer som ska ge förfrågningar, inte bara klick. Det omfattar kampanjer, konverteringsspårning och landningssidor, så att du ser vad varje krona ger tillbaka. Ingen fast prislista publiceras för Google Ads. Kontakta oss för en genomgång.
 
@@ -150,7 +150,7 @@ Ahlgrens säljer husbilar och husvagnar. ArboWeb har utvecklat deras webbplats m
 
 ## Om Grundaren
 
-**Amina Abah** är fullstack-utvecklare i Borås och grundare av ArboWeb, som drivs som en del av ARBO AB.
+**Amina Abah** är fullstack-utvecklare i Göteborg och grundare av ArboWeb, som drivs som en del av ARBO AB.
 
 - Har arbetat med webbplatser och webbappar i ungefär fem år
 - Utbildad lärare i engelska innan övergången till mjukvaruutveckling, och förklarar därför tekniska saker på ett enkelt sätt
@@ -165,10 +165,10 @@ ${faqs}
 
 ## Geografiska Tjänsteområden
 
-ArboWeb är baserat i Borås. Vi hjälper företag i:
+ArboWeb är baserat i Göteborg. Vi hjälper företag i:
 
-- **Borås** (huvudort)
-- **Sandared, Dalsjöfors, Viskafors och Fristad** (orter i Borås kommun)
+- **Göteborg** (huvudort)
+- **Sandared, Dalsjöfors, Viskafors och Fristad** (orter i Göteborg kommun)
 - **Bollebygd, Kinna (Mark kommun) och Ulricehamn**
 - **Övriga Sjuhärad och Västra Götaland**
 - **Hela Sverige**, eftersom webbutveckling, SEO och Google Ads fungerar på distans

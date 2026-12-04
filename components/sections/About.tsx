@@ -23,13 +23,13 @@ export function About({
     </>
   ),
   paragraphs = [
-    "I'm Amina Abah, a full-stack developer based in Borås, Sweden. I've spent about five years building websites and web apps, and I run ArboWeb as part of ARBO AB.",
+    "I'm Amina Abah, a full-stack developer based in Göteborg, Sweden. I've spent about five years building websites and web apps, and I run ArboWeb as part of ARBO AB.",
     'Before moving into software I trained and worked as an English teacher, which is why I explain technical work in plain language. I later completed a master’s degree in Information Technology and Learning at the University of Gothenburg, with a focus on AI safety, human-centred design and data privacy.',
     'When you work with ArboWeb you talk directly to the person who builds your site.',
   ],
   facts = [
     'Full-stack developer, about 5 years',
-    'Based in Borås, Sweden',
+    'Based in Göteborg, Sweden',
     'Master’s in Information Technology and Learning, University of Gothenburg',
     'Client work for Ahlgrens Husbilar',
   ],

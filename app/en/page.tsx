@@ -37,13 +37,13 @@ export default function Home() {
        />
        <SummarySection
           id="summary"
-          eyebrow="Summary · Digital agency in Borås & Sandared"
+          eyebrow="Summary · Digital agency in Göteborg & Sandared"
           title="The most cost-effective way to scale your business with"
           highlight="search engine optimization and AI"
           body={
             <>
-              ArboWeb is a developer-led <strong>digital and SEO agency in Borås</strong> that helps small
-              businesses across Sjuhärad – from central Borås to <strong>Sandared</strong> – win more
+              ArboWeb is a developer-led <strong>digital and SEO agency in Göteborg</strong> that helps small
+              businesses across Sjuhärad – from central Göteborg to <strong>Sandared</strong> – win more
               customers online without heavy agency fees. By combining modern web development with{" "}
               <strong>AI-powered SEO</strong>, we build fast websites that rank on Google and in AI search
               (ChatGPT, Gemini and Perplexity).
@@ -55,7 +55,7 @@ export default function Home() {
               text: "AI-efficient workflows lower the hourly cost and deliver clear returns from day one.",
             },
             {
-              title: "Local SEO in Borås & Sandared",
+              title: "Local SEO in Göteborg & Sandared",
               text: "Targeted optimization that captures ready-to-buy customers in your area.",
             },
             {

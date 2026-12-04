@@ -15,7 +15,7 @@ export function Services() {
       eyebrow="Tjänster"
       title={
         <>
-          Webbyrå i Borås för företag som vill <GradientText>synas lokalt</GradientText>
+          Webbyrå i Göteborg för företag som vill <GradientText>synas lokalt</GradientText>
         </>
       }
       intro="Snabba hemsidor och SEO för lokala företag, med en utvecklare som du pratar direkt med."

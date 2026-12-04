@@ -86,7 +86,7 @@ export function person(): Node {
     url: SITE.url,
     worksFor: { "@id": ORG_ID },
     alumniOf: { "@type": "CollegeOrUniversity", name: "University of Gothenburg" },
-    homeLocation: { "@type": "City", name: "Borås" },
+    homeLocation: { "@type": "City", name: "Göteborg" },
     knowsLanguage: SITE.languages,
   };
 }

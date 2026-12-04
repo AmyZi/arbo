@@ -12,7 +12,7 @@ export function Services() {
       eyebrow="Services"
       title={
         <>
-          Web Agency in Borås for Businesses That Want to <GradientText>Stand Out Locally</GradientText>
+          Web Agency in Göteborg for Businesses That Want to <GradientText>Stand Out Locally</GradientText>
         </>
       }
       intro="Fast websites and SEO for local businesses, working directly with your developer."

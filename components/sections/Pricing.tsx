@@ -110,7 +110,7 @@ const content = {
         price: '2 990 kr',
         cadence: 'mån (exkl. moms)',
         description:
-          'Följ dina sökpositioner, fånga fler leads och klättra förbi dina lokala konkurrenter i Borås.',
+          'Följ dina sökpositioner, fånga fler leads och klättra förbi dina lokala konkurrenter i Göteborg.',
         features: [
           'Allt i Kostnadsfri SEO-analys, plus:',
           'Spårning av sökord i realtid (upp till 100 sökord)',
