@@ -116,7 +116,6 @@ export default function PostPage({ params }: Props) {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
         />
       )}
-      <Navbar />
       <main className="pt-16">
         <article className="relative">
           {/* header */}
@@ -214,7 +213,6 @@ export default function PostPage({ params }: Props) {
         )}
 
         <Newsletter />
-        <Footer />
       </main>
     </>
   );

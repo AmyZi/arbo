@@ -27,7 +27,6 @@ export default function BlogPage() {
 
   return (
     <>
-      <Navbar />
       <main className="pt-16">
         <section className="relative overflow-hidden border-b border-border/60 py-20">
           <div className="absolute inset-0 bg-mesh-warm" />
@@ -64,7 +63,6 @@ export default function BlogPage() {
         )}
 
         <Newsletter />
-        <Footer />
       </main>
     </>
   );
