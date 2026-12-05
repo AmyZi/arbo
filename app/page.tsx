@@ -97,10 +97,10 @@ skräddarsydda system som når rätt kunder och ger mätbara resultat."
           body={
             <>
               ArboWeb är en utvecklarledd <strong>digital byrå och SEO-byrå i Göteborg</strong> som hjälper
-              småföretag i hela Sjuhärad – från centrala Göteborg till <strong>Sandared</strong> – att få fler
+              företag i <strong>Göteborg</strong>, <strong>Borås</strong> och i hela Sverige att få fler
               kunder online utan tunga byråarvoden. Genom att kombinera modern webbutveckling med{" "}
-              <strong>SEO med AI</strong> bygger vi snabba hemsidor som rankar både på Google och i AI-sök
-              (ChatGPT, Gemini och Perplexity).
+              <strong>AI SEO och GEO</strong> bygger vi snabba hemsidor som rankar både på Google och i
+              AI-sök (ChatGPT, Gemini och Perplexity).
             </>
           }
           items={[
