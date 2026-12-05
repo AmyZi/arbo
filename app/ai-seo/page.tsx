@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Hero } from "@/components/sections/Hero";
 import { SummarySection } from "@/components/sections/SummarySection";
+import {Workflow} from "@/components/sections/Workflow";
+
 import { JsonLd } from "@/components/JsonLd";
 import { SwedishLeadForm } from "@/components/SwedishLeadForm";
 
@@ -22,7 +24,6 @@ const heroContent = {
 };
 
 const summaryContent = {
-  id: "ai-seo-oversikt",
   eyebrow: "AI-SEO & GEO",
   title: "Byggt för att ranka på Google och",
   highlight: "rekommenderas av AI",
@@ -143,7 +144,7 @@ export default function AiSeoPage() {
     <>
       <JsonLd data={aiSeoStructuredData} />
       <Hero {...heroContent} />
-      <SummarySection {...summaryContent} />
+      <SummarySection id="Workflow" {...summaryContent} />
 
       {/* Ready to get started? Form Section */}
       <section

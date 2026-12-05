@@ -194,8 +194,10 @@ export const footerSections: { title: string; links: NavItem[] }[] = [
       { label: 'How It Works', href: '/#workflow' },
       { label: 'Pricing', href: '/#pricing' },
       { label: 'Blog', href: '/blog' },
-    ],
-  },
+      { label: 'AI & GEO-tjänster', href: '/ai-seo' },
+      { label: 'Google advertising', href: '/google-ads' },    ],
+  }
+ ] /*
   {
     title: 'Resources',
     links: [
@@ -214,7 +216,8 @@ export const footerSections: { title: string; links: NavItem[] }[] = [
       { label: 'Privacy', href: '/privacy' },
     ],
   },
-];
+];*/
+
 
 export const siteConfig = {
   name: 'Arbo',
