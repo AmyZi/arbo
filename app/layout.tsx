@@ -1,4 +1,5 @@
 // @ts-ignore: side-effect import for global CSS (handled by Next.js)
+import Script from 'next/script';
 import './globals.css';
 import type { Metadata } from 'next';
 import { Toaster } from '@/components/ui/sonner';
@@ -157,6 +158,22 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="sv" className={`${heading.variable} ${sora.variable}`} suppressHydrationWarning>
       <body className="font-sans bg-background text-foreground">
+        <head>
+          <script
+            async
+            src="https://www.googletagmanager.com/gtag/js?id=GTM-PPTV6FSC"
+          />
+          <script
+            dangerouslySetInnerHTML={{
+              __html: `
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){dataLayer.push(arguments);}
+                gtag('js', new Date());
+                gtag('config', 'GTM-PPTV6FSC');
+              `,
+            }}
+          />
+        </head>
         <JsonLd data={structuredData} />
         <SiteChrome>
           <Navbar />
