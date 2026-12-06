@@ -170,7 +170,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 function gtag(){dataLayer.push(arguments);}
                 gtag('js', new Date());
                 gtag('config', 'GT-PPTV6FSC');
-                gtag('config', 'G-MRPP2JVG');
+                gtag('config', 'G-P7SXZTDV');
               `,
             }}
           />
