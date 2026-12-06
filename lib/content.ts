@@ -127,6 +127,7 @@ export const navItems: NavItem[] = [
   { label: 'How It Works', href: '/#workflow' },
   { label: 'Blog', href: '/blog' },
   { label: 'Pricing', href: '/#pricing' },
+  { label: 'Get More Customers', href: '/get-started' },
 ];
 
 export type Faq = {

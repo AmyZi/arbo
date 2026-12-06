@@ -64,13 +64,13 @@ export function Navbar() {
               href="/contact"
               className="text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
             >
-              Contact
+              About
             </Link>
             <Button
               asChild
               className="group bg-gradient-warm text-white shadow-lg shadow-orange-500/25 hover:shadow-orange-500/40 hover:brightness-105"
             >
-              <Link href="/#newsletter">
+              <Link href="/get-started">
                 Get More Customers
                 <ArrowRight className="ml-1.5 h-4 w-4 transition-transform group-hover:translate-x-0.5" />
               </Link>
@@ -111,7 +111,7 @@ export function Navbar() {
                   asChild
                   className="mt-2 w-full bg-gradient-warm text-white shadow-lg shadow-orange-500/25"
                 >
-                  <Link href="/#newsletter" onClick={() => setOpen(false)}>
+                  <Link href="/get-started" onClick={() => setOpen(false)}>
                     Get More Customers
                     <ArrowRight className="ml-1.5 h-4 w-4" />
                   </Link>
