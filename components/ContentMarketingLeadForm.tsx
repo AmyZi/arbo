@@ -1,70 +1,73 @@
 'use client';
 
-import { useState } from 'react';
+import { useRef, useState } from 'react';
 import { ArrowRight, CheckCircle2, Loader2 } from 'lucide-react';
 
+const inputClass =
+  'mt-1.5 w-full rounded-xl border border-input bg-background px-4 py-2.5 text-sm text-foreground placeholder:text-muted-foreground/70 transition focus:border-orange-500/60 focus:outline-none focus:ring-2 focus:ring-orange-500/20';
+
+const labelClass = 'block text-sm font-medium text-foreground';
+
 export function ContentMarketingLeadForm() {
-  const [formData, setFormData] = useState({
-    name: '',
-    company: '',
-    contact: '',
-    product: '',
-    brandStory: '',
-    website: '', // honeypot
-  });
+  const renderedAtRef = useRef<number>(Date.now());
   const [status, setStatus] = useState<'idle' | 'submitting' | 'success' | 'error'>('idle');
   const [errorMessage, setErrorMessage] = useState('');
 
-  const handleSubmit = async (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     setStatus('submitting');
     setErrorMessage('');
+
+    const form = e.currentTarget;
+    const data = new FormData(form);
+    const get = (key: string) => String(data.get(key) || '').trim();
 
     try {
       const response = await fetch('/api/lead', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          name: formData.name,
-          business: formData.company,
-          contact: formData.contact,
-          email: formData.contact.includes('@') ? formData.contact : '',
-          phone: !formData.contact.includes('@') ? formData.contact : '',
-          service: 'Content Marketing',
-          message: `Produkt/Tjänst: ${formData.product}\nVarumärkesberättelse (1 mening): ${formData.brandStory}`,
-          website: formData.website,
+          name: get('name'),
+          business: get('company'),
+          email: get('email'),
+          phone: get('phone'),
+          message: `Tjänst: Content Marketing\nProdukt/Tjänst: ${get('product')}\nVarumärkesberättelse (1 mening): ${get('brandStory')}`,
+          // Honeypot checkbox + timing, same as the other lead forms
+          confirm_human: data.get('confirm_human') === 'on',
+          renderedAt: renderedAtRef.current,
+          elapsedMs: Date.now() - renderedAtRef.current,
         }),
       });
 
       if (!response.ok) {
-        throw new Error('Kunde inte skicka förfrågan just nu.');
+        const body = await response.json().catch(() => null);
+        throw new Error(body?.error || 'Kunde inte skicka förfrågan just nu.');
       }
 
       setStatus('success');
-      setFormData({
-        name: '',
-        company: '',
-        contact: '',
-        product: '',
-        brandStory: '',
-        website: '',
-      });
-    } catch {
+      form.reset();
+    } catch (err) {
       setStatus('error');
-      setErrorMessage('Något gick fel vid sändning. Försök igen eller mejla oss direkt.');
+      setErrorMessage(
+        err instanceof Error && err.message
+          ? err.message
+          : 'Något gick fel vid sändning. Försök igen eller mejla oss direkt.'
+      );
     }
   };
 
   if (status === 'success') {
     return (
-      <div className="rounded-2xl border border-emerald-500/30 bg-slate-900 p-8 text-center">
-        <CheckCircle2 className="mx-auto h-10 w-10 text-emerald-400" />
-        <h3 className="mt-4 text-xl font-semibold text-white">
+      <div className="rounded-2xl border border-orange-500/30 bg-card p-8 text-center shadow-lg shadow-orange-500/5">
+        <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-warm text-white shadow-lg shadow-orange-500/25">
+          <CheckCircle2 className="h-6 w-6" />
+        </div>
+        <h3 className="mt-4 font-display text-xl font-semibold text-foreground">
           Tack! Vi har tagit emot dina uppgifter
         </h3>
-        <p className="mt-2 text-sm text-slate-300">
+        <p className="mt-2 text-sm text-muted-foreground">
           Vi går igenom ert företag och er varumärkesberättelse och återkommer
-          inom kort med ett konkret innehållsförslag.
+          inom 24 timmar med ett konkret innehållsförslag.
         </p>
       </div>
     );
@@ -73,108 +76,116 @@ export function ContentMarketingLeadForm() {
   return (
     <form
       onSubmit={handleSubmit}
-      className="rounded-2xl border border-slate-800 bg-slate-900 p-6 sm:p-8"
+      className="rounded-2xl border border-border/60 bg-card p-6 shadow-sm sm:p-8"
     >
-      {/* Honeypot */}
-      <input
-        type="text"
-        name="website"
-        tabIndex={-1}
-        autoComplete="off"
-        value={formData.website}
-        onChange={(e) => setFormData({ ...formData, website: e.target.value })}
-        className="hidden"
-        aria-hidden="true"
-      />
+      {/* Honeypot checkbox (never seen or checked by real visitors) */}
+      <div className="sr-only" aria-hidden="true">
+        <input type="checkbox" name="confirm_human" tabIndex={-1} autoComplete="off" />
+      </div>
 
       <div className="grid gap-5 sm:grid-cols-2">
         <div>
-          <label htmlFor="cm-name" className="block text-sm font-medium text-slate-200">
+          <label htmlFor="cm-name" className={labelClass}>
             Namn *
           </label>
           <input
             id="cm-name"
+            name="name"
             type="text"
             required
+            maxLength={100}
             placeholder="Ditt för- och efternamn"
-            value={formData.name}
-            onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-            className="mt-1.5 w-full rounded-xl border border-slate-700 bg-slate-950 px-4 py-2.5 text-sm text-white placeholder:text-slate-500 focus:border-sky-400 focus:outline-none"
+            className={inputClass}
           />
         </div>
 
         <div>
-          <label htmlFor="cm-company" className="block text-sm font-medium text-slate-200">
+          <label htmlFor="cm-company" className={labelClass}>
             Företag *
           </label>
           <input
             id="cm-company"
+            name="company"
             type="text"
             required
+            maxLength={150}
             placeholder="Företagsnamn AB"
-            value={formData.company}
-            onChange={(e) => setFormData({ ...formData, company: e.target.value })}
-            className="mt-1.5 w-full rounded-xl border border-slate-700 bg-slate-950 px-4 py-2.5 text-sm text-white placeholder:text-slate-500 focus:border-sky-400 focus:outline-none"
+            className={inputClass}
           />
         </div>
       </div>
 
       <div className="mt-5 grid gap-5 sm:grid-cols-2">
         <div>
-          <label htmlFor="cm-contact" className="block text-sm font-medium text-slate-200">
-            Kontakt (e-post eller telefon) *
+          <label htmlFor="cm-email" className={labelClass}>
+            E-post *
           </label>
           <input
-            id="cm-contact"
-            type="text"
+            id="cm-email"
+            name="email"
+            type="email"
             required
-            placeholder="namn@foretag.se / 070-123 45 67"
-            value={formData.contact}
-            onChange={(e) => setFormData({ ...formData, contact: e.target.value })}
-            className="mt-1.5 w-full rounded-xl border border-slate-700 bg-slate-950 px-4 py-2.5 text-sm text-white placeholder:text-slate-500 focus:border-sky-400 focus:outline-none"
+            maxLength={200}
+            placeholder="namn@foretag.se"
+            className={inputClass}
           />
         </div>
 
         <div>
-          <label htmlFor="cm-product" className="block text-sm font-medium text-slate-200">
-            Produkt eller tjänst *
+          <label htmlFor="cm-phone" className={labelClass}>
+            Telefon <span className="font-normal text-muted-foreground">(valfritt)</span>
           </label>
           <input
-            id="cm-product"
-            type="text"
-            required
-            placeholder="Vad säljer eller erbjuder ni?"
-            value={formData.product}
-            onChange={(e) => setFormData({ ...formData, product: e.target.value })}
-            className="mt-1.5 w-full rounded-xl border border-slate-700 bg-slate-950 px-4 py-2.5 text-sm text-white placeholder:text-slate-500 focus:border-sky-400 focus:outline-none"
+            id="cm-phone"
+            name="phone"
+            type="tel"
+            maxLength={50}
+            placeholder="070-123 45 67"
+            className={inputClass}
           />
         </div>
       </div>
 
       <div className="mt-5">
-        <label htmlFor="cm-story" className="block text-sm font-medium text-slate-200">
+        <label htmlFor="cm-product" className={labelClass}>
+          Produkt eller tjänst *
+        </label>
+        <input
+          id="cm-product"
+          name="product"
+          type="text"
+          required
+          maxLength={300}
+          placeholder="Vad säljer eller erbjuder ni?"
+          className={inputClass}
+        />
+      </div>
+
+      <div className="mt-5">
+        <label htmlFor="cm-story" className={labelClass}>
           Er varumärkesberättelse med en mening *
         </label>
         <input
           id="cm-story"
+          name="brandStory"
           type="text"
           required
           maxLength={220}
           placeholder="T.ex. Vi hjälper svenska byggföretag att spara tid med molnbaserad projektplanering."
-          value={formData.brandStory}
-          onChange={(e) => setFormData({ ...formData, brandStory: e.target.value })}
-          className="mt-1.5 w-full rounded-xl border border-slate-700 bg-slate-950 px-4 py-2.5 text-sm text-white placeholder:text-slate-500 focus:border-sky-400 focus:outline-none"
+          className={inputClass}
         />
       </div>
 
       {status === 'error' && (
-        <p className="mt-4 text-sm text-rose-400">{errorMessage}</p>
+        <p role="alert" className="mt-4 text-sm text-destructive">
+          {errorMessage}
+        </p>
       )}
 
       <button
         type="submit"
         disabled={status === 'submitting'}
-        className="group mt-6 inline-flex w-full items-center justify-center rounded-xl bg-sky-500 px-6 py-3.5 text-sm font-semibold text-slate-950 transition hover:bg-sky-400 disabled:opacity-60"
+        className="group mt-6 inline-flex h-12 w-full items-center justify-center rounded-xl bg-gradient-warm px-6 text-sm font-semibold text-white shadow-lg shadow-orange-500/25 transition hover:shadow-orange-500/40 hover:brightness-105 disabled:opacity-60"
       >
         {status === 'submitting' ? (
           <>
