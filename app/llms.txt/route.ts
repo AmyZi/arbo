@@ -26,6 +26,7 @@ export function GET() {
     link('Webbyrå i Göteborg', '/webbyra-boras', 'Hemsidor och webbutveckling för småföretag i Göteborg: tjänster, paket, process, kundexempel och vanliga frågor.'),
     link('SEO-byrå i Göteborg', '/seo-byra-boras', 'Lokal SEO, sökmotoroptimering och teknisk SEO i Göteborg: Core Web Vitals, Google-företagsprofil, on-page, schema och uppföljning i Search Console.'),
     link('Tjänster (hemsidor, SEO, Google Ads, innehållsstrategi)', '/webbyra-boras#tjanster', 'Sektion med alla tjänster: hemsida för företag, SEO, bokning och skräddarsydda system, Google Ads, innehållsstrategi samt mätning och förbättring.'),
+    link('Content Marketing & AI-innehållsstrategi', '/content-marketing', 'Utvecklarledd content marketing, sökords- och AI-frågeanalys, copywriting och JSON-LD strukturerat innehåll som rankar på Google och citeras i ChatGPT, Gemini och Google AI Overviews.'),
     '',
     '## Priser & Kontakt',
     link('Priser och paket', '/webbyra-boras#priser', 'Kostnadsfri SEO-analys (0 kr), Rank & Track löpande SEO (2 990 kr/mån exkl. moms) och skräddarsydd webbplats (offert, fast pris efter genomgång).'),
