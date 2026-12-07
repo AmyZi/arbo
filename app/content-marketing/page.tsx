@@ -1,10 +1,10 @@
 import type { Metadata } from 'next';
 import {
   ArrowRight,
-  FileText,
-  Search,
+  Clapperboard,
+  Film,
+  PenTool,
   Sparkles,
-  TrendingUp,
 } from 'lucide-react';
 import { siteConfig } from '@/lib/content';
 import { ContentMarketingLeadForm } from '@/components/ContentMarketingLeadForm';
@@ -14,16 +14,16 @@ import { Reveal, GradientText } from '@/components/motion/Reveal';
 const pageUrl = `${siteConfig.url}/content-marketing`;
 
 export const metadata: Metadata = {
-  title: 'Content Marketing & AI-innehållsstrategi för företag | ArboWeb',
+  title: 'Social Media Content & Videoproduktion för företag | ArboWeb',
   description:
-    'Utvecklarledd content marketing och innehållsstrategi som rankar på Google och citeras av ChatGPT, Gemini och Perplexity. Få skräddarsytt innehåll som driver affärer.',
+    'Vi skriver manus, regisserar och producerar träffsäkert innehåll för Instagram Reels, TikTok, LinkedIn och YouTube. Få en helhetslösning som bygger varumärke och driver affärer.',
   alternates: {
     canonical: pageUrl,
   },
   openGraph: {
-    title: 'Content Marketing som driver kunder på Google och i AI-sök | ArboWeb',
+    title: 'Social Media Content – Manus, Regi & Produktion | ArboWeb',
     description:
-      'Vi kombinerar sökdata, AI-optimering (GEO) och teknisk SEO för att skapa innehåll som dina kunder faktiskt hittar och litar på.',
+      'Från idé och manus till inspelning, klippning och publicering. Vi hjälper företag att synas med innehåll som fångar uppmärksamhet och konverterar.',
     url: pageUrl,
     siteName: 'ArboWeb',
     locale: 'sv_SE',
@@ -33,65 +33,65 @@ export const metadata: Metadata = {
 
 const faqs = [
   {
-    question: 'Vad är skillnaden mellan vanlig content marketing och AI-anpassat innehåll?',
+    question: 'Vad ingår när ni tar hand om vårt sociala medie-innehåll?',
     answer:
-      'Traditionell content marketing fokuserar enbart på nyckelord för Googles klassiska sökresultat. AI-anpassat innehåll (GEO) struktureras även med tydliga direkt-svar, entitetssamband och JSON-LD-schema så att ChatGPT, Gemini och Google AI Overviews enkelt kan citera och rekommendera ditt företag.',
+      'Vi sköter hela kedjan: idéutveckling, manus och hooks, personregi och inspelning (på plats eller på distans), klippning, ljuddesign, textning och publiceringsfärdiga format anpassade för varje kanal.',
   },
   {
-    question: 'Hur snabbt ger content marketing resultat i form av fler kunder?',
+    question: 'Vilka kanaler och format producerar ni innehåll för?',
     answer:
-      'De första indikationerna i Google Search Console syns ofta inom 3–6 veckor efter publicering och indexering. Kontinuerlig tillväxt av kvalificerade förfrågningar byggs upp över 3–6 månader i takt med att dina ämneskluster stärker hela webbplatsens auktoritet.',
+      'Vi producerar främst kortformat och video för Instagram Reels, TikTok, LinkedIn och YouTube Shorts, samt tillhörande bildkaruseller och konverterande inläggstexter.',
   },
   {
-    question: 'Skriver ni texterna åt oss eller behöver vi ta fram underlag själva?',
+    question: 'Måste vi själva veta vad vi ska säga framför kameran?',
     answer:
-      'Vi sköter hela processen: sökordsanalys, struktur, copywriting, teknisk publicering och strukturerad data. Du behöver bara ge oss en kort bild av ditt erbjudande och din varumärkesberättelse så tar vi fram färdiga utkast för ditt godkännande.',
+      'Nej. Utifrån ert erbjudande och er varumärkesberättelse tar vi fram färdiga manus, talpunkter och regi så att det känns naturligt och tryggt under inspelningen.',
   },
   {
-    question: 'Passar content marketing även för mindre företag och lokala tjänster?',
+    question: 'Hur kopplas vårt sociala innehåll ihop med vår webbplats och SEO?',
     answer:
-      'Ja. Små och medelstora företag vinner ofta snabbast på nischade, köpdrivna artiklar och tjänstesidor som svarar på kundernas konkreta frågor före köp – utan att behöva konkurrera med dyra annonser om varje klick.',
+      'Eftersom vi även bygger och optimerar webbplatser säkerställer vi att era videos, rubriker och landningssidor hänger ihop – så att trafiken från sociala medier faktiskt leder till förfrågningar och affärer.',
   },
 ];
 
 const pillars = [
   {
-    icon: Search,
-    title: '1. Sökords- och AI-frågeanalys',
-    text: 'Vi kartlägger exakt vilka problem, jämförelser och köpfrågor dina bästa kunder söker efter – både i Google Search Console och i konversationsbaserade AI-sökningar.',
+    icon: PenTool,
+    title: '1. Idé, koncept & manus',
+    text: 'Vi tar fram vassa hooks, storyboards och manus byggda kring er varumärkesberättelse och era kunders verkliga frågor – så att ni fångar uppmärksamheten under de första två sekunderna.',
   },
   {
-    icon: FileText,
-    title: '2. Strukturerat innehåll & JSON-LD',
-    text: 'Varje sida byggs med logisk rubrikhierarki, skarpa sammanfattningar och semantisk schema-data så att både människor och språkmodeller förstår varför ditt erbjudande är bäst.',
+    icon: Clapperboard,
+    title: '2. Regi & inspelning',
+    text: 'Tydlig regi av bildutsnitt, ljus, tonalitet och leverans framför kameran. Vi styr inspelningen steg för steg så att ni slipper gissa vad som fungerar.',
   },
   {
-    icon: TrendingUp,
-    title: '3. Konvertering & mätbar tillväxt',
-    text: 'Trafik utan affärer är meningslös. Vi kopplar varje artikel och tjänstesida till tydliga nästa steg, spårbara formulär och löpande optimering baserad på verklig data.',
+    icon: Film,
+    title: '3. Klippning & kanaloptimering',
+    text: 'Rapp klippning, dynamisk textning, ljud och sökbara captions anpassade för Instagram, TikTok, LinkedIn och YouTube – redo att publiceras och konvertera.',
   },
 ];
 
 const steps = [
   {
     step: '1',
-    title: 'Nuläge & sökdata',
-    desc: 'Genomgång av din nuvarande sajt, konkurrenter och kommersiella sökord.',
+    title: 'Varumärke & målgrupp',
+    desc: 'Vi går igenom er produkt, tonalitet, målgrupp och vilka kanaler som ger bäst effekt.',
   },
   {
     step: '2',
-    title: 'Innehållsplan & struktur',
-    desc: 'Prioriterad lista över landningssidor och guider med tydlig SEO-hierarki.',
+    title: 'Manus & innehållsplan',
+    desc: 'Färdiga idéer, hooks och inspelningsmanus för en hel månads innehåll åt gången.',
   },
   {
     step: '3',
-    title: 'Produktion & schema',
-    desc: 'Vi skriver texterna utifrån ditt varumärke och lägger till teknisk metadata.',
+    title: 'Regi & produktion',
+    desc: 'Effektiv inspelning följt av klippning, textning och grafisk anpassning.',
   },
   {
     step: '4',
-    title: 'Indexering & uppföljning',
-    desc: 'Publicering, indexeringsbegäran och uppföljning av ranking och leads.',
+    title: 'Publicering & uppföljning',
+    desc: 'Leverans och publicering med fokus på räckvidd, engagemang och nya kundkontakter.',
   },
 ];
 
@@ -103,17 +103,17 @@ export default function ContentMarketingPage() {
         '@type': 'WebPage',
         '@id': `${pageUrl}#webpage`,
         url: pageUrl,
-        name: 'Content Marketing & AI-innehållsstrategi för företag | ArboWeb',
+        name: 'Social Media Content & Videoproduktion för företag | ArboWeb',
         description:
-          'Utvecklarledd content marketing och GEO-anpassad innehållsstrategi för små och medelstora företag i Sverige.',
+          'Manus, regi och produktion av social media-innehåll för företag i Sverige.',
         inLanguage: 'sv-SE',
         isPartOf: { '@id': `${siteConfig.url}#website` },
       },
       {
         '@type': 'Service',
         '@id': `${pageUrl}#service`,
-        name: 'Content Marketing & Innehållsstrategi',
-        serviceType: 'Content Marketing och AI-SEO',
+        name: 'Social Media Content & Videoproduktion',
+        serviceType: 'Content Production, Manus och Regi för Sociala Medier',
         provider: {
           '@type': 'Organization',
           name: 'ArboWeb (ARBO AB)',
@@ -124,7 +124,7 @@ export default function ContentMarketingPage() {
           name: 'Sverige',
         },
         description:
-          'Strategi, copywriting, teknisk on-page SEO och strukturerad data (JSON-LD) som ökar synligheten på Google och i AI-sökmotorer.',
+          'Idé, manusförfattande, regi, inspelning och redigering av video och innehåll för Instagram, TikTok, LinkedIn och YouTube.',
       },
       {
         '@type': 'BreadcrumbList',
@@ -138,7 +138,7 @@ export default function ContentMarketingPage() {
           {
             '@type': 'ListItem',
             position: 2,
-            name: 'Content Marketing',
+            name: 'Social Media Content',
             item: pageUrl,
           },
         ],
@@ -166,32 +166,32 @@ export default function ContentMarketingPage() {
 
       {/* HERO */}
       <section className="relative overflow-hidden pb-20 pt-24 sm:pb-28 sm:pt-28">
-        <div className="absolute inset-0 bg-mesh-warm" />
-        <div className="absolute inset-0 bg-grid mask-fade-b opacity-60" />
-        <div className="absolute -top-24 left-1/2 h-72 w-[42rem] -translate-x-1/2 rounded-full bg-gradient-warm opacity-20 blur-[120px]" />
+        <div className="pointer-events-none absolute inset-0 bg-mesh-warm" />
+        <div className="pointer-events-none absolute inset-0 bg-grid mask-fade-b opacity-60" />
+        <div className="pointer-events-none absolute -top-24 left-1/2 h-72 w-[42rem] -translate-x-1/2 rounded-full bg-gradient-warm opacity-20 blur-[120px]" />
 
-        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl text-center lg:text-left">
             <Reveal>
               <div className="inline-flex items-center gap-2 rounded-full border border-orange-500/30 bg-orange-500/10 px-4 py-1.5 text-sm font-medium text-orange-700 dark:text-orange-300">
                 <Sparkles className="h-3.5 w-3.5" />
-                <span>Content Marketing &amp; GEO för svenska företag</span>
+                <span>Manus, Regi &amp; Social Media Produktion</span>
               </div>
             </Reveal>
 
             <Reveal delay={0.05}>
               <h1 className="mt-6 font-display text-4xl font-extrabold leading-[1.1] tracking-tight text-foreground sm:text-5xl lg:text-6xl">
-                Content Marketing som ger{' '}
-                <GradientText>fler kunder på Google och i AI-sök</GradientText>
+                Social Media Content som{' '}
+                <GradientText>bygger varumärke och driver affärer</GradientText>
               </h1>
             </Reveal>
 
             <Reveal delay={0.1}>
               <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg lg:mx-0">
-                Sluta publicera texter som ingen läser. Vi kombinerar sökdata, skarp
-                copywriting och teknisk struktur så att ditt företag rankar högt i
-                sökresultaten och rekommenderas direkt i ChatGPT, Gemini och Google
-                AI Overviews.
+                Vi skriver manus, regisserar och producerar träffsäkert innehåll
+                för Instagram, TikTok, LinkedIn och YouTube. Från första idé till
+                färdigklippt video – byggt för att stoppa scrollen och göra tittare
+                till kunder.
               </p>
             </Reveal>
 
@@ -201,14 +201,14 @@ export default function ContentMarketingPage() {
                   href="#kontaktformular"
                   className="group inline-flex h-12 items-center justify-center gap-1.5 rounded-xl bg-gradient-warm px-6 text-sm font-semibold text-white shadow-lg shadow-orange-500/25 transition hover:shadow-orange-500/40 hover:brightness-105"
                 >
-                  Få ett innehållsförslag för ditt företag
+                  Få ett konceptförslag för ert varumärke
                   <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
                 </a>
                 <a
                   href="#metod"
                   className="inline-flex h-12 items-center justify-center rounded-xl border border-border bg-background/60 px-6 text-sm font-semibold text-foreground backdrop-blur-sm transition hover:border-orange-500/40 hover:text-orange-600 dark:hover:text-orange-400"
                 >
-                  Se hur vi arbetar
+                  Se hur vi producerar
                 </a>
               </div>
             </Reveal>
@@ -221,25 +221,25 @@ export default function ContentMarketingPage() {
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
           <Reveal className="max-w-3xl">
             <span className="text-xs font-semibold uppercase tracking-widest text-orange-600 dark:text-orange-400">
-              Varför det räcker inte att blogga
+              Varför kvalitet slår kvantitet
             </span>
             <h2 className="mt-2 font-display text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
-              Varför traditionellt bloggande inte räcker{' '}
-              <GradientText>2026</GradientText>
+              Sluta posta utan plan – låt oss{' '}
+              <GradientText>skriva, regissera och producera</GradientText>
             </h2>
             <p className="mt-4 text-base leading-relaxed text-muted-foreground sm:text-lg">
-              Sökbeteendet har förändrats i grunden. Kunder ställer hela frågor till
-              Google och AI-assistenter innan de tar kontakt – och generiska AI-texter
-              utan egen expertis filtreras bort. För att vinna affärer idag krävs
-              innehåll med tydlig auktoritet, konkret kundnytta och maskinläsbar
-              struktur.
+              De flesta företag har varken tid eller struktur för att hålla ett
+              jämnt flöde av engagerande video och inlägg. Utan tydlig regi och
+              stark berättelse försvinner innehållet i flödet. Vi tar helhetsansvar
+              för er kreativa produktion och kopplar den direkt till er digitala
+              närvaro.
             </p>
           </Reveal>
 
           <div id="metod" className="mt-14 scroll-mt-24">
             <Reveal>
               <h2 className="font-display text-2xl font-bold tracking-tight text-foreground sm:text-3xl">
-                Så bygger vi innehåll som rankar och konverterar
+                Från manus till färdig produktion i tre steg
               </h2>
             </Reveal>
 
@@ -269,18 +269,18 @@ export default function ContentMarketingPage() {
 
       {/* WORKFLOW */}
       <section className="relative overflow-hidden border-y border-border/50 bg-muted/20 py-16 sm:py-24">
-        <div className="absolute inset-0 bg-dots opacity-40" />
+        <div className="pointer-events-none absolute inset-0 bg-dots opacity-40" />
         <div className="relative mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
           <Reveal className="mx-auto max-w-2xl text-center">
             <span className="text-xs font-semibold uppercase tracking-widest text-orange-600 dark:text-orange-400">
-              Arbetsprocess
+              Produktionsflöde
             </span>
             <h2 className="mt-2 font-display text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
-              Från analys till <GradientText>publicering</GradientText>
+              Från idé till <GradientText>publicerat innehåll</GradientText>
             </h2>
             <p className="mt-4 text-muted-foreground">
-              Du arbetar direkt med utvecklare och SEO-strateg utan onödiga
-              mellanhänder.
+              En smidig och repeterbar process där du slipper fastna i teknik,
+              manusskrivande och redigering.
             </p>
           </Reveal>
 
@@ -310,8 +310,8 @@ export default function ContentMarketingPage() {
         eyebrow="FAQ"
         title={
           <>
-            Vanliga frågor om Content Marketing &amp;{' '}
-            <GradientText>AI-innehåll</GradientText>
+            Vanliga frågor om{' '}
+            <GradientText>Social Media Content &amp; Produktion</GradientText>
           </>
         }
         items={faqs}
@@ -327,32 +327,32 @@ export default function ContentMarketingPage() {
           <div className="grid gap-10 rounded-2xl border border-border/60 bg-card/70 p-6 shadow-sm backdrop-blur-sm sm:p-10 lg:grid-cols-12 lg:items-start">
             <div className="lg:col-span-5">
               <span className="text-xs font-semibold uppercase tracking-widest text-orange-600 dark:text-orange-400">
-                Kostnadsfritt innehållsförslag
+                Starta er produktion
               </span>
               <h2
                 id="kontaktformular-heading"
                 className="mt-2 font-display text-2xl font-bold tracking-tight text-foreground sm:text-3xl"
               >
-                Berätta om ditt företag – så tar vi fram ett konkret upplägg
+                Berätta om ert varumärke – så tar vi fram ett konkret innehållsförslag
               </h2>
               <p className="mt-4 text-base leading-relaxed text-muted-foreground">
-                Fyll i några korta uppgifter om ditt företag, din produkt och er
-                varumärkesberättelse. Vi återkommer med förslag på innehåll och
-                sökord anpassade för er målgrupp.
+                Fyll i fem korta uppgifter om ert företag, er produkt och er
+                varumärkesberättelse. Vi återkommer med idéer på format, manus och
+                upplägg för era sociala kanaler.
               </p>
 
               <ul className="mt-6 space-y-3 text-sm text-muted-foreground">
                 <li className="flex items-center gap-2.5">
                   <span className="h-1.5 w-1.5 rounded-full bg-orange-500" />
-                  <span>Kostnadsfri genomgång utan bindning</span>
+                  <span>Manus, regi och färdigklippt video i ett upplägg</span>
                 </li>
                 <li className="flex items-center gap-2.5">
                   <span className="h-1.5 w-1.5 rounded-full bg-orange-500" />
-                  <span>Anpassat för både Google SEO och AI-sök</span>
+                  <span>Anpassat för Reels, TikTok, LinkedIn och YouTube</span>
                 </li>
                 <li className="flex items-center gap-2.5">
                   <span className="h-1.5 w-1.5 rounded-full bg-orange-500" />
-                  <span>Direktkontakt med utvecklare &amp; strateg i Göteborg</span>
+                  <span>Kostnadsfritt första konceptförslag utan bindning</span>
                 </li>
               </ul>
             </div>

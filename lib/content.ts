@@ -196,7 +196,9 @@ export const footerSections: { title: string; links: NavItem[] }[] = [
       { label: 'Pricing', href: '/#pricing' },
       { label: 'Blog', href: '/blog' },
       { label: 'AI & GEO-tjänster', href: '/ai-seo' },
-      { label: 'Google advertising', href: '/google-ads' },    ],
+      { label: 'Google advertising', href: '/google-ads' },
+      { label: 'Social Media Campaigns', href: '/content-marketing' },
+      ],
   }
  ] /*
   {
