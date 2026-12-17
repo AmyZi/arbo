@@ -95,9 +95,9 @@ export async function GET() {
 - **E-post:** ${siteConfig.email}
 - **Telefon:** +46 73 735 00 19
 
-ArboWeb fungerar som webbyrå, digitalbyrå och SEO-byrå i Borås. Vi bygger snabba, mobilanpassade hemsidor för småföretag och arbetar med sökmotoroptimering, lokal SEO, SEO med AI och Google Ads. Det som skiljer ArboWeb från en traditionell byrå är att du pratar direkt med den som bygger och optimerar din sajt, utan säljled och mellanhänder. Vi utgår från Borås men arbetar digitalt med kunder i hela Sverige.
+ArboWeb fungerar som webbyrå, digitalbyrå och SEO-byrå i Borås. Vi bygger snabba, mobilanpassade hemsidor för småföretag och arbetar med sökmotoroptimering, lokal SEO, SEO med AI och Google Ads. Det som skiljer ArboWeb från en traditionell byrå är att du pratar direkt med den som bygger och optimerar din sajt, utan säljled och mellanhänder. Vi utgår från Borås och arbetar med kunder i Borås, Göteborg, Sjuhärad och resten av Sverige. Vi söker aktivt nya kunduppdrag i Göteborg.
 
-English: ArboWeb is a developer-led web agency, SEO agency and Google Ads consultancy based in Borås, Sweden, operated by ARBO AB. Clients work directly with the developer who builds their site. We build fast websites (Next.js or WordPress) and provide local SEO, technical SEO, AI-assisted SEO and Google Ads management for small businesses in Sweden.
+English: ArboWeb is a developer-led web agency, SEO agency and Google Ads consultancy based in Borås, Sweden, and serving clients in Borås, Göteborg, Sjuhärad and across Sweden. Clients work directly with the developer who builds their site. We build fast websites (Next.js or WordPress) and provide local SEO, technical SEO, AI-assisted SEO and Google Ads management for small businesses in Sweden.
 
 ## Tjänster
 
@@ -108,7 +108,7 @@ Vi bygger snabba, mobilanpassade hemsidor för företag som du enkelt uppdaterar
 ### Lokal & teknisk SEO (SEO Borås, SEO-byrå Borås, sökmotoroptimering Borås)
 
 - **Teknisk SEO och Core Web Vitals:** rättning av indexering, sitemap, canonical-adresser, felaktiga länkar och laddtider.
-- **Lokal SEO och Google-företagsprofil:** uppsättning och optimering av profilen och lokala signaler så att kunder i Borås, Sandared, Dalsjöfors och Viskafors hittar dig.
+- **Lokal SEO och Google-företagsprofil:** uppsättning och optimering av profilen och lokala signaler så att kunder i Borås, Göteborg, Sandared, Dalsjöfors och Viskafors hittar dig.
 - **On-page och innehållsstruktur:** rubriker, titlar, texter och intern länkning som matchar hur kunderna söker, med en tydlig sida per tjänst.
 - **Schema och uppföljning i Search Console:** strukturerad data och uppföljning i verkliga sökdata.
 
@@ -165,9 +165,10 @@ ${faqs}
 
 ## Geografiska Tjänsteområden
 
-ArboWeb är baserat i Borås. Vi hjälper företag i:
+ArboWeb är baserat i Borås och tar även uppdrag i Göteborg. Vi hjälper företag i:
 
-- **Borås** (huvudort)
+- **Borås** (bas och huvudort)
+- **Göteborg** (kundområde, digitala uppdrag)
 - **Sandared, Dalsjöfors, Viskafors och Fristad** (Borås och närliggande orter i Sjuhärad)
 - **Bollebygd, Kinna (Mark kommun) och Ulricehamn**
 - **Övriga Sjuhärad och Västra Götaland**
