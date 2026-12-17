@@ -13,9 +13,9 @@ import { GetStartedForm } from '../get-started/GetStartedForm';
 import { Services, Process } from './Sections';
 
 const path = '/webbyra-boras';
-const TITLE = 'Webbyrå i Borås – hemsidor som syns på Google | ArboWeb';
+const TITLE = 'Webbyrå i Borås för företag | Hemsidor & SEO – ArboWeb';
 const DESCRIPTION =
-  'ArboWeb är en utvecklarledd webbyrå i Borås. Vi bygger snabba hemsidor och jobbar med SEO för småföretag. Begär en kostnadsfri SEO-analys.';
+  'Behöver ditt företag en ny hemsida? ArboWeb är en utvecklarledd webbyrå i Borås som bygger snabba, sökoptimerade webbplatser. Begär en kostnadsfri analys.';
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -101,7 +101,7 @@ export default function WebbyraBorasPage() {
                 Utvecklarledd webbyrå i Borås
               </GlowBadge>
               <h1 className="mt-6 font-display text-4xl font-extrabold tracking-tighter text-foreground sm:text-5xl">
-                Webbyrå i Borås som bygger hemsidor{' '}
+                Webbyrå i Borås för företag som bygger hemsidor{' '}
                 <GradientText>som syns på Google.</GradientText>
               </h1>
               <p className="mt-5 max-w-xl text-lg text-muted-foreground">
@@ -118,6 +118,13 @@ export default function WebbyraBorasPage() {
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </a>
               </Button>
+              <p className="mt-4 text-sm text-muted-foreground">
+                Letar du främst efter hjälp med synlighet på Google?{' '}
+                <Link href="/seo-byra-boras" className="font-medium text-orange-700 underline underline-offset-4 dark:text-orange-300">
+                  Läs om SEO-byrån i Borås
+                </Link>
+                .
+              </p>
             </Reveal>
 
             <Reveal delay={0.1}>
@@ -149,7 +156,7 @@ export default function WebbyraBorasPage() {
               </p>
             </Reveal>
 
-            <div className="mt-16 grid gap-5 lg:grid-cols-3">
+            <div className="mt-16 grid gap-5 sm:grid-cols-2">
               {packages.map((p, i) => (
                 <Reveal key={p.name} delay={i * 0.08}>
                   <div

@@ -12,7 +12,7 @@ import { baseNodes, webPage, breadcrumbs, service, faqEntities, graph } from '@/
 import { GetStartedForm } from '../get-started/GetStartedForm';
 
 const path = '/seo-byra-boras';
-const TITLE = 'SEO-byrå i Borås – lokal SEO som ger köpklara kunder | ArboWeb';
+const TITLE = 'SEO-byrå i Borås för företag | Lokal SEO – ArboWeb';
 const DESCRIPTION =
   'SEO byrå i Borås med utvecklare i teamet. Lokal SEO, sökmotoroptimering och teknisk SEO för företag i Borås, Sandared, Dalsjöfors och Viskafors. Begär en kostnadsfri SEO-analys.';
 
@@ -176,7 +176,7 @@ export default function SeoByraBorasPage() {
                 Lokal SEO och sökmotoroptimering i Borås
               </GlowBadge>
               <h1 className="mt-6 font-display text-4xl font-extrabold tracking-tighter text-foreground sm:text-5xl">
-                SEO-byrå i Borås: <GradientText>dina kunder letar redan efter dig</GradientText>
+                SEO-byrå i Borås för företag: <GradientText>bli synlig när kunder söker</GradientText>
                 {' '}– se till att de hittar dig
               </h1>
               <p className="mt-5 max-w-xl text-lg text-muted-foreground">
@@ -194,6 +194,13 @@ export default function SeoByraBorasPage() {
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </a>
               </Button>
+              <p className="mt-4 text-sm text-muted-foreground">
+                Behöver du även en ny webbplats?{' '}
+                <Link href="/webbyra-boras" className="font-medium text-orange-700 underline underline-offset-4 dark:text-orange-300">
+                  Läs om vår webbyrå i Borås
+                </Link>
+                .
+              </p>
             </Reveal>
 
             <Reveal delay={0.1}>
